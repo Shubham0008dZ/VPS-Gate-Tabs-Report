@@ -1,0 +1,5994 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123B73">
+  <meta name="description" content="Vanasthali Public School weekly tablet inspection report.">
+  <title>Weekly Tablet Inspection Report | Vanasthali Public School</title>
+
+  <style>
+    :root {
+      --navy: #123b73;
+      --navy-2: #0d2f61;
+      --blue: #1c58a5;
+      --blue-50: #eef5ff;
+      --blue-100: #dceaff;
+      --ink: #172c4b;
+      --muted: #6c7d94;
+      --line: #dce5ef;
+      --surface: #ffffff;
+      --page: #f2f6fb;
+      --green: #16804b;
+      --green-bg: #eaf7ef;
+      --green-line: #9fd3b2;
+      --red: #c43b42;
+      --red-bg: #fff0f1;
+      --red-line: #edb7bc;
+      --shadow: 0 3px 14px rgba(22, 54, 94, .055);
+      --radius: 13px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-width: 320px;
+      background: var(--page);
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--page);
+      font-family: Inter, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+      max-width: 100%;
+    }
+
+    button {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .icon-sprite {
+      position: absolute;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+    }
+
+    .ic {
+      width: 19px;
+      height: 19px;
+      display: inline-block;
+      flex: 0 0 auto;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .ic-sm {
+      width: 16px;
+      height: 16px;
+    }
+
+    .ic-lg {
+      width: 22px;
+      height: 22px;
+    }
+
+    /* SCHOOL HEADER */
+
+    .school-header {
+      width: 100%;
+      color: var(--navy);
+      background: linear-gradient(
+        105deg,
+        #ffffff 0%,
+        #f2f7ff 52%,
+        #e3efff 100%
+      );
+      border-bottom: 1px solid #c8dcf5;
+    }
+
+    .header-inner {
+      width: 100%;
+      min-height: 86px;
+      padding: 10px clamp(14px, 2.5vw, 38px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-logo-wrap {
+      width: 64px;
+      height: 64px;
+      flex: 0 0 64px;
+      display: grid;
+      place-items: center;
+      padding: 2px;
+      overflow: hidden;
+      background: transparent;
+    }
+
+    .brand-logo {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .brand-name {
+      min-width: 0;
+      color: var(--navy-2);
+      font-size: clamp(19px, 2.1vw, 31px);
+      line-height: 1.15;
+      font-weight: 820;
+      letter-spacing: -.55px;
+      overflow-wrap: anywhere;
+    }
+
+    .report-pill {
+      flex: 0 1 auto;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 46px;
+      padding: 10px 17px;
+      border-radius: 12px;
+      color: #fff;
+      background: linear-gradient(135deg, #123b73, #0b3479);
+      border: 1px solid rgba(255,255,255,.28);
+      box-shadow: 0 3px 12px rgba(18,59,115,.14);
+      font-size: clamp(12px, 1.25vw, 16px);
+      font-weight: 760;
+      letter-spacing: .02px;
+    }
+
+    .report-pill span {
+      min-width: 0;
+    }
+
+    /* PAGE LAYOUT */
+
+    .page-shell {
+      width: 100%;
+      padding: 17px clamp(12px, 2vw, 30px) 28px;
+    }
+
+    .top-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(290px, 350px);
+      gap: 14px;
+      align-items: stretch;
+      margin-bottom: 14px;
+    }
+
+    .panel {
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .panel-heading {
+      min-height: 39px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--navy);
+      background: linear-gradient(90deg, #e8f1fd, #f3f7fd);
+      border-bottom: 1px solid #e0eaf6;
+      font-size: 15px;
+      font-weight: 780;
+    }
+
+    .panel-heading .ic {
+      color: var(--blue);
+    }
+
+    .heading-note {
+      margin-left: auto;
+      color: #6f8199;
+      font-size: 10px;
+      font-weight: 750;
+      letter-spacing: .7px;
+    }
+
+    .panel-body {
+      padding: 13px 15px 15px;
+    }
+
+    /* INSPECTION DETAILS */
+
+    .details-grid {
+      display: grid;
+      grid-template-columns:
+        minmax(145px, .85fr)
+        minmax(135px, .8fr)
+        minmax(180px, 1.2fr);
+      gap: 12px;
+      align-items: end;
+    }
+
+    .field {
+      min-width: 0;
+    }
+
+    .field label,
+    .field-label {
+      display: block;
+      margin: 0 0 6px;
+      color: #304662;
+      font-size: 12px;
+      font-weight: 730;
+    }
+
+    .req {
+      color: #d13b48;
+    }
+
+    .control {
+      width: 100%;
+      min-width: 0;
+      min-height: 40px;
+      padding: 9px 11px;
+      border: 1px solid #d4deea;
+      border-radius: 8px;
+      outline: none;
+      color: #233b58;
+      background: #fff;
+      font-size: 13px;
+      transition:
+        border-color .18s ease,
+        box-shadow .18s ease,
+        background .18s ease;
+    }
+
+    .control:focus {
+      border-color: #6392ca;
+      box-shadow: 0 0 0 3px rgba(45, 105, 177, .11);
+    }
+
+    .control::placeholder {
+      color: #9aa7b6;
+    }
+
+    textarea.control {
+      min-height: 68px;
+      resize: vertical;
+      line-height: 1.45;
+    }
+
+    .helper {
+      margin-top: 4px;
+      color: #8795a7;
+      font-size: 10px;
+      line-height: 1.4;
+    }
+
+    /* CUSTOM DATE + GATE CONTROLS */
+
+    .date-trigger,
+    .gate-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .date-trigger .ic,
+    .gate-trigger .ic {
+      color: #647b98;
+    }
+
+    .date-trigger-value,
+    .gate-trigger-value {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .date-trigger-value.is-placeholder {
+      color: #9aa7b6;
+    }
+
+    .gate-chevron {
+      transition: transform .2s ease;
+    }
+
+    .gate-trigger[aria-expanded="true"] .gate-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* CALENDAR POPOVER */
+
+    .calendar-popover {
+      position: fixed;
+      z-index: 1200;
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr);
+      width: min(520px, calc(100vw - 16px));
+      max-height: min(440px, calc(100dvh - 16px));
+      overflow: hidden;
+      border: 1px solid #d7e1ed;
+      border-radius: 19px;
+      background: #fff;
+      box-shadow: 0 18px 55px rgba(20, 48, 84, .22);
+    }
+
+    .calendar-months {
+      min-height: 0;
+      overflow-y: auto;
+      padding: 7px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      background: #347fe9;
+      scrollbar-width: thin;
+    }
+
+    .calendar-month {
+      flex: 0 0 auto;
+      min-height: 32px;
+      width: 100%;
+      border: 0;
+      border-radius: 8px;
+      color: rgba(255,255,255,.96);
+      background: transparent;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 650;
+      text-align: center;
+    }
+
+    .calendar-month:hover {
+      background: rgba(255,255,255,.14);
+    }
+
+    .calendar-month.active {
+      color: #2873dc;
+      background: #fff;
+      box-shadow: 0 2px 7px rgba(12,50,112,.12);
+    }
+
+    .calendar-main {
+      min-width: 0;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      overflow: auto;
+    }
+
+    .calendar-toolbar {
+      min-height: 62px;
+      padding: 12px 14px;
+      display: grid;
+      grid-template-columns: 34px minmax(90px, 1fr) minmax(92px, 132px) 34px;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .calendar-nav {
+      width: 34px;
+      height: 38px;
+      border: 0;
+      border-radius: 8px;
+      color: #657286;
+      background: transparent;
+      cursor: pointer;
+      font-size: 29px;
+      line-height: 1;
+    }
+
+    .calendar-nav:hover {
+      color: var(--blue);
+      background: #eef5ff;
+    }
+
+    .calendar-month-title {
+      min-width: 0;
+      color: #1c2533;
+      font-size: clamp(16px, 2vw, 23px);
+      font-weight: 750;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .calendar-year {
+      width: 100%;
+      min-height: 42px;
+      padding: 7px 10px;
+      border: 1px solid #d2dce8;
+      border-radius: 12px;
+      color: #202a38;
+      background: #fff;
+      font-size: 15px;
+      font-weight: 650;
+    }
+
+    .calendar-weekdays,
+    .calendar-days {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      text-align: center;
+    }
+
+    .calendar-weekdays {
+      min-height: 34px;
+      align-items: center;
+      padding: 0 7px;
+      color: #3e7fdd;
+      background: #f0f5ff;
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    .calendar-days {
+      padding: 5px;
+      gap: 2px 1px;
+    }
+
+    .calendar-day {
+      min-width: 0;
+      min-height: 36px;
+      aspect-ratio: auto;
+      display: grid;
+      place-items: center;
+      border: 1px solid transparent;
+      border-radius: 50%;
+      color: #202a38;
+      background: transparent;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    .calendar-day:hover {
+      border-color: #a9c8f4;
+      background: #f1f6ff;
+    }
+
+    .calendar-day.outside {
+      color: #b6bec9;
+      font-weight: 500;
+    }
+
+    .calendar-day.today {
+      border-color: #4b8ce9;
+      color: #226bd0;
+    }
+
+    .calendar-day.selected {
+      border: 2px solid #3d83e7;
+      color: #236ed5;
+      background: #f7faff;
+    }
+
+    .calendar-footer {
+      min-height: 46px;
+      margin-top: auto;
+      padding: 8px 13px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-top: 1px solid #e8edf4;
+    }
+
+    .calendar-footer button {
+      min-height: 35px;
+      padding: 6px 10px;
+      border: 0;
+      border-radius: 8px;
+      color: #526071;
+      background: transparent;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .calendar-footer button:hover {
+      background: #f1f5fb;
+    }
+
+    .calendar-footer .calendar-footer-month {
+      margin-right: 5px;
+      color: #3178dc;
+    }
+
+    .calendar-footer .calendar-today {
+      color: #347fe9;
+    }
+
+    .calendar-footer .calendar-cancel {
+      margin-left: auto;
+    }
+
+    /* CUSTOM GATE DROPDOWN */
+
+    .gate-menu {
+      position: fixed;
+      z-index: 1201;
+      min-width: 160px;
+      padding: 5px;
+      border: 1px solid #dce5ef;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 12px 30px rgba(22, 54, 94, .16);
+    }
+
+    .gate-option {
+      width: 100%;
+      min-height: 42px;
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border: 0;
+      border-radius: 7px;
+      color: #263e5d;
+      background: #fff;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 650;
+      text-align: left;
+    }
+
+    .gate-option:hover,
+    .gate-option:focus-visible {
+      outline: 0;
+      background: #eef5ff;
+    }
+
+    .gate-option[aria-selected="true"] {
+      color: #1454a0;
+      background: #eaf2ff;
+    }
+
+    /* GUARD SELFIE */
+
+    .selfie-panel .panel-body {
+      height: calc(100% - 39px);
+      min-height: 112px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .selfie-preview-wrap {
+      width: 104px;
+      height: 91px;
+      flex: 0 0 104px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border: 1px solid #d8e1eb;
+      border-radius: 10px;
+      background: linear-gradient(145deg, #f5f7fa, #e9eef5);
+      color: #a4afbd;
+    }
+
+    .selfie-preview-wrap .ic {
+      width: 38px;
+      height: 38px;
+      stroke-width: 1.35;
+    }
+
+    .selfie-preview {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .selfie-actions {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .selfie-status {
+      min-height: 18px;
+      margin-bottom: 7px;
+      color: #718096;
+      font-size: 11px;
+      font-weight: 650;
+    }
+
+    .selfie-status.ok {
+      color: var(--green);
+    }
+
+    .selfie-status.bad {
+      color: var(--red);
+    }
+
+    /* BUTTONS */
+
+    .btn {
+      min-height: 37px;
+      padding: 8px 13px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      font-size: 12px;
+      line-height: 1.2;
+      font-weight: 750;
+      transition:
+        background .18s ease,
+        border-color .18s ease,
+        transform .18s ease,
+        box-shadow .18s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      color: #fff;
+      background: var(--navy);
+      border-color: var(--navy);
+      box-shadow: 0 2px 6px rgba(18,59,115,.13);
+    }
+
+    .btn-primary:hover {
+      background: #194e91;
+    }
+
+    .btn-light {
+      color: #52657d;
+      background: #fff;
+      border-color: #d4deea;
+    }
+
+    .btn-light:hover {
+      background: #f7f9fc;
+    }
+
+    .btn:disabled {
+      opacity: .55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* CHECKLIST */
+
+    .checklist-panel {
+      margin-bottom: 14px;
+    }
+
+    /*
+      Continuous one-column layout.
+      Expanded Not Working fields do not create blank grid cells.
+    */
+
+    .check-grid {
+      padding: 13px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 9px;
+      align-items: stretch;
+    }
+
+    .check-card {
+      min-width: 0;
+      padding: 11px 12px;
+      border: 1px solid #dfe7f0;
+      border-radius: 10px;
+      background: #fff;
+      transition:
+        border-color .2s ease,
+        background .2s ease,
+        box-shadow .2s ease;
+    }
+
+    .check-card.is-working {
+      border-color: #dce9e1;
+    }
+
+    .check-card.is-not-working {
+      border-color: var(--red-line);
+      background: #fffafa;
+    }
+
+    .check-topline {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .check-number {
+      width: 25px;
+      height: 25px;
+      flex: 0 0 25px;
+      display: grid;
+      place-items: center;
+      border-radius: 7px;
+      color: var(--navy);
+      background: #edf4fd;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .check-icon {
+      width: 21px;
+      height: 21px;
+      flex: 0 0 21px;
+      color: var(--navy);
+    }
+
+    .check-name {
+      min-width: 0;
+      flex: 1;
+      color: #243d5c;
+      font-size: 12px;
+      font-weight: 770;
+    }
+
+    .status-group {
+      display: flex;
+      gap: 7px;
+      margin-left: auto;
+    }
+
+    .status-choice {
+      position: relative;
+      display: inline-flex;
+      min-width: 105px;
+    }
+
+    .status-choice input {
+      position: absolute;
+      opacity: 0;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .status-choice span {
+      min-height: 34px;
+      width: 100%;
+      padding: 7px 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: 1px solid #dce4ed;
+      border-radius: 7px;
+      color: #54657a;
+      background: #fff;
+      cursor: pointer;
+      white-space: nowrap;
+      font-size: 11px;
+      font-weight: 740;
+      transition:
+        color .18s ease,
+        background .18s ease,
+        border-color .18s ease,
+        box-shadow .18s ease;
+    }
+
+    .status-choice span .ic {
+      width: 14px;
+      height: 14px;
+    }
+
+    .status-choice input:checked + span {
+      color: var(--green);
+      border-color: var(--green-line);
+      background: var(--green-bg);
+    }
+
+    .status-choice input[value="Not Working"]:checked + span {
+      color: var(--red);
+      border-color: var(--red-line);
+      background: var(--red-bg);
+    }
+
+    .status-choice input:focus-visible + span {
+      outline: 3px solid rgba(50, 113, 185, .2);
+      outline-offset: 1px;
+    }
+
+    .inline-issue {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      margin-top: 0;
+      transition:
+        grid-template-rows .27s ease,
+        opacity .22s ease,
+        margin-top .27s ease;
+    }
+
+    .inline-issue.open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      margin-top: 10px;
+    }
+
+    .inline-issue-inner {
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .issue-content {
+      padding: 10px;
+      border: 1px solid #f0d7d9;
+      border-radius: 8px;
+      background: #fff5f5;
+    }
+
+    .issue-kicker {
+      margin-bottom: 9px;
+      color: #a34449;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .7px;
+    }
+
+    .issue-fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .issue-fields .control {
+      min-height: 61px;
+    }
+
+    /* ADDITIONAL INFORMATION */
+
+    .additional-panel {
+      margin-bottom: 14px;
+    }
+
+    .additional-grid {
+      padding: 13px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+    }
+
+    .additional-card {
+      min-width: 0;
+      padding: 11px;
+      border: 1px solid #e1e8f0;
+      border-radius: 9px;
+    }
+
+    .additional-card + .additional-card {
+      border-left: 1px solid #dfe6ef;
+    }
+
+    .question-title {
+      margin-bottom: 9px;
+      color: #304662;
+      font-size: 12px;
+      font-weight: 780;
+    }
+
+    .yes-no {
+      display: flex;
+      gap: 8px;
+    }
+
+    .yes-no .status-choice {
+      flex: 1;
+    }
+
+    .yes-no .status-choice span {
+      min-height: 36px;
+    }
+
+    .conditional {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      margin-top: 0;
+      transition:
+        grid-template-rows .27s ease,
+        opacity .22s ease,
+        margin-top .27s ease;
+    }
+
+    .conditional.open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      margin-top: 10px;
+    }
+
+    .conditional-inner {
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .conditional-inner .control {
+      min-height: 66px;
+    }
+
+    /* SIGNATURE */
+
+    .signature-panel {
+      margin-bottom: 14px;
+    }
+
+    .signature-body {
+      padding: 13px;
+    }
+
+    .signature-box {
+      border: 1px solid #dbe4ee;
+      border-radius: 9px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .signature-toolbar {
+      min-height: 38px;
+      padding: 7px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #f7f9fc;
+      border-bottom: 1px solid #e7edf4;
+    }
+
+    .signature-toolbar span {
+      color: #5d7088;
+      font-size: 11px;
+      font-weight: 650;
+    }
+
+    #signaturePad {
+      width: 100%;
+      height: 112px;
+      display: block;
+      background: #fff;
+      touch-action: none;
+      cursor: crosshair;
+    }
+
+    .signature-hint {
+      padding: 7px 10px;
+      border-top: 1px solid #eef2f6;
+      color: #8795a7;
+      font-size: 10px;
+      text-align: center;
+    }
+
+    /* SUBMIT */
+
+    .submit-bar {
+      padding: 11px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 9px;
+      border: 1px solid #dce8f6;
+      border-radius: 10px;
+      background: #eaf2fc;
+    }
+
+    .submit-btn {
+      min-width: 195px;
+      min-height: 42px;
+      font-size: 13px;
+    }
+
+    .clear-form-btn {
+      min-width: 112px;
+    }
+
+    .form-message {
+      display: none;
+      margin-top: 12px;
+      padding: 11px 13px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 650;
+    }
+
+    .form-message.show {
+      display: block;
+    }
+
+    .form-message.info {
+      color: #315d91;
+      background: #edf5ff;
+      border: 1px solid #d0e2f7;
+    }
+
+    .form-message.success {
+      color: #146b40;
+      background: #eaf7ef;
+      border: 1px solid #bfe3cd;
+    }
+
+    .form-message.error {
+      color: #a3333b;
+      background: #fff0f1;
+      border: 1px solid #f0c7ca;
+    }
+
+    .privacy-note {
+      margin: 9px 2px 0;
+      color: #8794a5;
+      font-size: 10px;
+    }
+
+    .footer {
+      padding: 16px 5px 0;
+      text-align: center;
+      color: #8b98a8;
+      font-size: 10px;
+      letter-spacing: .35px;
+    }
+
+    /* CAMERA DIALOG */
+
+    dialog {
+      width: min(94vw, 560px);
+      max-width: 560px;
+      padding: 0;
+      border: 0;
+      border-radius: 16px;
+      background: #fff;
+      color: var(--ink);
+      box-shadow: 0 24px 70px rgba(9, 30, 61, .28);
+    }
+
+    dialog::backdrop {
+      background: rgba(8, 24, 47, .62);
+      backdrop-filter: blur(3px);
+    }
+
+    .camera-head {
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #e5ebf2;
+    }
+
+    .camera-head strong {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--navy);
+      font-size: 14px;
+    }
+
+    .camera-stage {
+      position: relative;
+      background: #101820;
+      min-height: 260px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    #cameraVideo {
+      width: 100%;
+      max-height: 65vh;
+      display: block;
+      object-fit: cover;
+      transform: scaleX(-1);
+    }
+
+    .face-guide {
+      position: absolute;
+      width: 43%;
+      height: 70%;
+      max-height: 330px;
+      border: 2px dashed rgba(255,255,255,.86);
+      border-radius: 48% 48% 44% 44%;
+      pointer-events: none;
+      box-shadow: 0 0 0 999px rgba(0,0,0,.12);
+    }
+
+    .camera-tip {
+      padding: 10px 14px;
+      color: #66788e;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .camera-status {
+      min-height: 19px;
+      padding: 0 14px 10px;
+      color: #64758a;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .camera-actions {
+      padding: 0 14px 14px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    /* RESPONSIVE: CALENDAR */
+
+    @media (max-width: 680px) {
+      .brand-logo-wrap {
+        width: 49px;
+        height: 49px;
+        flex-basis: 49px;
+      }
+
+      .calendar-popover {
+        grid-template-columns: 56px minmax(0, 1fr);
+        width: calc(100vw - 16px);
+        max-height: min(440px, calc(100dvh - 16px));
+        border-radius: 14px;
+      }
+
+      .calendar-months {
+        padding: 5px 4px;
+      }
+
+      .calendar-month {
+        min-height: 28px;
+        font-size: 11px;
+      }
+
+      .calendar-toolbar {
+        min-height: 52px;
+        padding: 7px 6px;
+        grid-template-columns: 27px minmax(55px, 1fr) minmax(76px, 92px) 27px;
+        gap: 3px;
+      }
+
+      .calendar-nav {
+        width: 27px;
+        height: 34px;
+        font-size: 24px;
+      }
+
+      .calendar-month-title {
+        font-size: 15px;
+      }
+
+      .calendar-year {
+        min-height: 36px;
+        padding: 5px;
+        font-size: 13px;
+      }
+
+      .calendar-weekdays {
+        min-height: 29px;
+        padding: 0 3px;
+        font-size: 10px;
+      }
+
+      .calendar-days {
+        padding: 5px 3px;
+        gap: 2px 1px;
+      }
+
+      .calendar-day {
+        min-height: clamp(26px, 7vw, 32px);
+        font-size: 12px;
+      }
+
+      .calendar-footer {
+        min-height: 42px;
+        padding: 5px 6px;
+        gap: 3px;
+      }
+
+      .calendar-footer button {
+        min-height: 32px;
+        padding: 5px 6px;
+        font-size: 11px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .calendar-popover {
+        grid-template-columns: 56px minmax(0, 1fr);
+      }
+
+      .calendar-month {
+        min-height: 29px;
+        font-size: 11px;
+      }
+
+      .calendar-toolbar {
+        grid-template-columns: 24px minmax(45px, 1fr) minmax(68px, 80px) 24px;
+      }
+
+      .calendar-day {
+        min-height: 27px;
+        font-size: 11px;
+      }
+
+      .calendar-footer button {
+        padding-left: 4px;
+        padding-right: 4px;
+      }
+    }
+
+    /* RESPONSIVE: TABLETS */
+
+    @media (min-width: 1500px) {
+      .page-shell {
+        padding-left: 28px;
+        padding-right: 28px;
+      }
+
+      .check-grid {
+        gap: 11px;
+      }
+
+      .check-card {
+        padding: 13px 15px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .top-grid {
+        grid-template-columns: minmax(0, 1fr) 280px;
+      }
+
+      .details-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .details-grid .field:last-child {
+        grid-column: 1 / -1;
+      }
+
+      .check-topline {
+        flex-wrap: wrap;
+      }
+
+      .status-group {
+        width: 100%;
+        margin-left: 35px;
+      }
+
+      .status-choice {
+        flex: 1 1 0;
+      }
+    }
+
+    /* RESPONSIVE: MOBILE */
+
+    @media (max-width: 680px) {
+      .header-inner {
+        min-height: 0;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 9px;
+        padding: 10px 12px 12px;
+      }
+
+      .brand {
+        gap: 10px;
+        width: 100%;
+      }
+
+      .brand-logo-wrap {
+        width: 49px;
+        height: 49px;
+        flex-basis: 49px;
+      }
+
+      .brand-name {
+        font-size: clamp(17px, 5vw, 21px);
+      }
+
+      .report-pill {
+        width: 100%;
+        min-height: 39px;
+        padding: 8px 11px;
+        font-size: 12px;
+      }
+
+      .report-pill .ic {
+        width: 17px;
+        height: 17px;
+      }
+
+      .page-shell {
+        padding: 10px 9px 20px;
+      }
+
+      .top-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+
+      .panel-heading {
+        padding: 8px 11px;
+        font-size: 14px;
+      }
+
+      .heading-note {
+        font-size: 9px;
+        letter-spacing: .35px;
+      }
+
+      .panel-body {
+        padding: 11px;
+      }
+
+      .details-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+      }
+
+      .details-grid .field:last-child {
+        grid-column: auto;
+      }
+
+      .selfie-panel .panel-body {
+        min-height: 104px;
+      }
+
+      .selfie-preview-wrap {
+        width: 86px;
+        height: 82px;
+        flex-basis: 86px;
+      }
+
+      .check-grid {
+        padding: 9px;
+        gap: 8px;
+      }
+
+      .check-card {
+        padding: 10px;
+      }
+
+      .check-topline {
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .check-name {
+        flex: 1 1 170px;
+        font-size: 12px;
+      }
+
+      .status-group {
+        width: 100%;
+        margin-left: 33px;
+        gap: 7px;
+      }
+
+      .status-choice {
+        min-width: 0;
+      }
+
+      .status-choice span {
+        min-height: 36px;
+        padding: 7px 8px;
+        font-size: 11px;
+      }
+
+      .issue-fields {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+      }
+
+      .issue-fields .control {
+        min-height: 64px;
+      }
+
+      .additional-grid {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 9px;
+        gap: 9px;
+      }
+
+      .additional-card {
+        padding: 10px;
+      }
+
+      .additional-card + .additional-card {
+        border-left: 1px solid #e1e8f0;
+      }
+
+      .submit-bar {
+        padding: 9px;
+        gap: 8px;
+      }
+
+      .submit-btn {
+        min-width: 0;
+        flex: 1 1 auto;
+      }
+
+      .clear-form-btn {
+        min-width: 95px;
+      }
+
+      .signature-body {
+        padding: 9px;
+      }
+
+      #signaturePad {
+        height: 105px;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .brand-name {
+        font-size: 17px;
+      }
+
+      .check-name {
+        flex-basis: calc(100% - 65px);
+      }
+
+      .status-group {
+        margin-left: 33px;
+      }
+
+      .status-choice span {
+        gap: 4px;
+        padding: 7px 5px;
+        font-size: 10px;
+      }
+
+      .submit-bar {
+        flex-direction: column-reverse;
+        align-items: stretch;
+      }
+
+      .submit-btn,
+      .clear-form-btn {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    /* HEADER BANNER + LANGUAGE / THEME CONTROLS */
+
+    .header-inner {
+      gap: 16px;
+    }
+
+    .brand {
+      flex: 1 1 380px;
+      min-width: 0;
+    }
+
+    .brand-banner {
+      display: block;
+      width: min(100%, 560px);
+      height: 70px;
+      object-fit: contain;
+      object-position: left center;
+      background: #fff;
+      border-radius: 4px;
+    }
+
+    .header-actions {
+      min-width: 0;
+      flex: 0 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .header-tools {
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .language-wrap {
+      position: relative;
+    }
+
+    .header-tool-button {
+      min-height: 42px;
+      padding: 8px 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border: 1px solid #d4deea;
+      border-radius: 10px;
+      color: #294766;
+      background: #fff;
+      box-shadow: 0 2px 7px rgba(22,54,94,.06);
+      cursor: pointer;
+      white-space: nowrap;
+      font-size: 12px;
+      font-weight: 750;
+      transition: background .22s ease, color .22s ease, border-color .22s ease;
+    }
+
+    .header-tool-button:hover {
+      background: #f1f6ff;
+      border-color: #b8cde7;
+    }
+
+    .header-tool-button .ic {
+      width: 17px;
+      height: 17px;
+    }
+
+    .tool-chevron {
+      transition: transform .2s ease;
+    }
+
+    #languageTrigger[aria-expanded="true"] .tool-chevron {
+      transform: rotate(180deg);
+    }
+
+    .language-menu {
+      position: absolute;
+      z-index: 1250;
+      top: calc(100% + 8px);
+      left: 0;
+      width: 184px;
+      padding: 6px;
+      border: 1px solid #dce5ef;
+      border-radius: 11px;
+      color: #294766;
+      background: #fff;
+      box-shadow: 0 12px 30px rgba(22,54,94,.17);
+    }
+
+    .language-menu-title {
+      padding: 7px 9px 8px;
+      color: #8492a4;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .5px;
+    }
+
+    .language-option {
+      width: 100%;
+      min-height: 38px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border: 0;
+      border-radius: 7px;
+      color: #294766;
+      background: transparent;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 650;
+      text-align: left;
+    }
+
+    .language-option:hover,
+    .language-option[aria-checked="true"] {
+      color: #1454a0;
+      background: #eef5ff;
+    }
+
+    .language-check {
+      opacity: 0;
+      color: #16804b;
+      font-weight: 900;
+    }
+
+    .language-option[aria-checked="true"] .language-check {
+      opacity: 1;
+    }
+
+    /* DARK MODE TOKENS */
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --navy: #a9cbff;
+      --navy-2: #e0ebfb;
+      --blue: #86b8ff;
+      --blue-50: #1d2b40;
+      --blue-100: #293d5b;
+      --ink: #e5edf8;
+      --muted: #a5b2c5;
+      --line: #35445a;
+      --surface: #172235;
+      --page: #0c1422;
+      --green: #69d49a;
+      --green-bg: #153b2a;
+      --green-line: #367c59;
+      --red: #ff969d;
+      --red-bg: #3b2028;
+      --red-line: #88464f;
+      --shadow: 0 3px 14px rgba(0,0,0,.22);
+    }
+
+    :root[data-theme="dark"] body {
+      color: var(--ink);
+      background: var(--page);
+    }
+
+    :root[data-theme="dark"] .school-header {
+      background: linear-gradient(105deg, #101b2c, #172943 55%, #1b3454);
+      border-color: #304764;
+    }
+
+    :root[data-theme="dark"] .brand-banner {
+      background: #fff;
+    }
+
+    :root[data-theme="dark"] .panel,
+    :root[data-theme="dark"] .check-card,
+    :root[data-theme="dark"] .additional-card,
+    :root[data-theme="dark"] .signature-box {
+      color: var(--ink);
+      background: var(--surface);
+      border-color: var(--line);
+    }
+
+    :root[data-theme="dark"] .panel-heading {
+      color: #d6e6ff;
+      background: linear-gradient(90deg, #1d304b, #1a293e);
+      border-color: #354963;
+    }
+
+    :root[data-theme="dark"] .heading-note,
+    :root[data-theme="dark"] .helper,
+    :root[data-theme="dark"] .privacy-note,
+    :root[data-theme="dark"] .footer {
+      color: #9aabc0;
+    }
+
+    :root[data-theme="dark"] .field label,
+    :root[data-theme="dark"] .field-label,
+    :root[data-theme="dark"] .question-title,
+    :root[data-theme="dark"] .signature-toolbar span {
+      color: #c7d5e8;
+    }
+
+    :root[data-theme="dark"] .control,
+    :root[data-theme="dark"] .calendar-year {
+      color: #e5edf8;
+      background: #101b2c;
+      border-color: #3a4b63;
+    }
+
+    :root[data-theme="dark"] .control::placeholder {
+      color: #8292a8;
+    }
+
+    :root[data-theme="dark"] .calendar-popover,
+    :root[data-theme="dark"] .calendar-main,
+    :root[data-theme="dark"] .language-menu,
+    :root[data-theme="dark"] .gate-menu {
+      color: var(--ink);
+      background: #172235;
+      border-color: #3a4a61;
+    }
+
+    :root[data-theme="dark"] .calendar-month-title {
+      color: #e5edf8;
+    }
+
+    :root[data-theme="dark"] .calendar-weekdays {
+      color: #a8caff;
+      background: #22344e;
+    }
+
+    :root[data-theme="dark"] .calendar-day {
+      color: #e1eaf7;
+    }
+
+    :root[data-theme="dark"] .calendar-day.outside {
+      color: #64748b;
+    }
+
+    :root[data-theme="dark"] .calendar-day:hover {
+      color: #fff;
+      background: #263d5d;
+    }
+
+    :root[data-theme="dark"] .calendar-footer {
+      border-color: #35445a;
+    }
+
+    :root[data-theme="dark"] .calendar-footer button,
+    :root[data-theme="dark"] .gate-option,
+    :root[data-theme="dark"] .language-option {
+      color: #dce7f5;
+      background: transparent;
+    }
+
+    :root[data-theme="dark"] .calendar-footer button:hover,
+    :root[data-theme="dark"] .gate-option:hover,
+    :root[data-theme="dark"] .gate-option[aria-selected="true"],
+    :root[data-theme="dark"] .language-option:hover,
+    :root[data-theme="dark"] .language-option[aria-checked="true"] {
+      background: #263b58;
+    }
+
+    :root[data-theme="dark"] .gate-trigger,
+    :root[data-theme="dark"] .date-trigger,
+    :root[data-theme="dark"] .header-tool-button {
+      color: #e4edf8;
+      background: #17263a;
+      border-color: #40536c;
+    }
+
+    :root[data-theme="dark"] .header-tool-button:hover {
+      background: #263a55;
+    }
+
+    :root[data-theme="dark"] .check-card.is-working {
+      background: #142b22;
+      border-color: #367c59;
+    }
+
+    :root[data-theme="dark"] .check-card.is-not-working {
+      background: #2c1b23;
+      border-color: #88464f;
+    }
+
+    :root[data-theme="dark"] .check-name {
+      color: #e3ecf8;
+    }
+
+    :root[data-theme="dark"] .check-number {
+      color: #dbeaff;
+      background: #293e5b;
+    }
+
+    :root[data-theme="dark"] .status-choice span {
+      color: #c1cede;
+      background: #172235;
+      border-color: #40516a;
+    }
+
+    :root[data-theme="dark"] .status-choice input:checked + span {
+      color: #75dfa3;
+      background: #153b2a;
+      border-color: #367c59;
+    }
+
+    :root[data-theme="dark"] .status-choice input[value="Not Working"]:checked + span {
+      color: #ff9ca2;
+      background: #3b2028;
+      border-color: #88464f;
+    }
+
+    :root[data-theme="dark"] .issue-content {
+      color: #f0dfe2;
+      background: #2b1d25;
+      border-color: #67404a;
+    }
+
+    :root[data-theme="dark"] .issue-kicker {
+      color: #ff9da3;
+    }
+
+    :root[data-theme="dark"] .signature-toolbar {
+      background: #1e2c40;
+      border-color: #35445a;
+    }
+
+    :root[data-theme="dark"] #signaturePad {
+      background: #fff;
+    }
+
+    :root[data-theme="dark"] .signature-hint {
+      color: #a2b0c3;
+      background: #1a293d;
+      border-color: #35445a;
+    }
+
+    :root[data-theme="dark"] .submit-bar {
+      background: #172a43;
+      border-color: #354b68;
+    }
+
+    :root[data-theme="dark"] .btn-light {
+      color: #dce7f5;
+      background: #1d2d43;
+      border-color: #40516a;
+    }
+
+    :root[data-theme="dark"] .btn-light:hover {
+      background: #293d58;
+    }
+
+    :root[data-theme="dark"] .btn-primary {
+      color: #fff;
+      background: #24599a;
+      border-color: #4778b5;
+    }
+
+    :root[data-theme="dark"] .btn-primary:hover {
+      background: #2c68ad;
+    }
+
+    :root[data-theme="dark"] .selfie-preview-wrap {
+      color: #aab8ca;
+      background: #223248;
+      border-color: #40516a;
+    }
+
+    :root[data-theme="dark"] .calendar-day.selected {
+      color: #9fc5ff;
+      background: #223b5d;
+      border-color: #77aaf0;
+    }
+
+    :root[data-theme="dark"] .calendar-day.today {
+      color: #9fc5ff;
+      border-color: #77aaf0;
+    }
+
+    :root[data-theme="dark"] .form-message.info {
+      color: #c4dcff;
+      background: #1b304d;
+      border-color: #3d5d82;
+    }
+
+    :root[data-theme="dark"] .form-message.success {
+      color: #8ae2b0;
+      background: #163b2b;
+      border-color: #347b57;
+    }
+
+    :root[data-theme="dark"] .form-message.error {
+      color: #ffabb0;
+      background: #3b2028;
+      border-color: #88464f;
+    }
+
+    :root[data-theme="dark"] dialog {
+      color: var(--ink);
+      background: #172235;
+    }
+
+    :root[data-theme="dark"] .camera-head {
+      border-color: #35445a;
+    }
+
+    :root[data-theme="dark"] .camera-tip,
+    :root[data-theme="dark"] .camera-status {
+      color: #aab8ca;
+    }
+
+    /* THEME TRANSITION: REVEAL FROM THE BUTTON */
+
+    ::view-transition-old(root) {
+      animation: none;
+      z-index: 1;
+    }
+
+    ::view-transition-new(root) {
+      z-index: 2;
+      animation: vps-theme-reveal .78s cubic-bezier(.2,.75,.25,1) both;
+      clip-path: circle(0 at var(--theme-x, 50%) var(--theme-y, 50%));
+    }
+
+    @keyframes vps-theme-reveal {
+      to {
+        clip-path: circle(
+          var(--theme-radius, 150vmax)
+          at var(--theme-x, 50%) var(--theme-y, 50%)
+        );
+      }
+    }
+
+    /* Transitions for browsers that do not support View Transition API */
+
+    html,
+    body,
+    .school-header,
+    .panel,
+    .panel-heading,
+    .check-card,
+    .additional-card,
+    .control,
+    .submit-bar,
+    .signature-box,
+    .signature-toolbar,
+    .calendar-popover,
+    .calendar-main,
+    .calendar-weekdays,
+    .calendar-day,
+    .language-menu,
+    .gate-menu,
+    .header-tool-button,
+    .status-choice span,
+    .issue-content {
+      transition:
+        background-color .55s ease,
+        color .45s ease,
+        border-color .45s ease,
+        box-shadow .45s ease;
+    }
+
+    /* RESPONSIVE HEADER */
+
+    @media (max-width: 1000px) {
+      .header-inner {
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        flex: 1 1 100%;
+      }
+
+      .header-actions {
+        width: 100%;
+        justify-content: flex-end;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .header-inner {
+        min-height: 0;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .brand {
+        width: 100%;
+      }
+
+      .brand-banner {
+        width: min(100%, 560px);
+        height: auto;
+        max-height: 58px;
+      }
+
+      .header-actions {
+        width: 100%;
+        justify-content: space-between;
+        gap: 7px;
+      }
+
+      .header-tools {
+        gap: 6px;
+      }
+
+      .header-tool-button {
+        min-height: 38px;
+        padding: 7px 9px;
+        font-size: 11px;
+      }
+
+      .header-actions .report-pill {
+        width: auto;
+        min-height: 38px;
+        padding: 7px 10px;
+        font-size: 11px;
+        justify-content: center;
+        flex: 0 1 auto;
+      }
+
+      .header-actions .report-pill .ic {
+        width: 16px;
+        height: 16px;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .header-tool-button {
+        padding: 7px;
+        gap: 5px;
+      }
+
+      #themeButtonLabel {
+        font-size: 10px;
+      }
+
+      .header-actions {
+        flex-wrap: wrap;
+      }
+
+      .header-tools {
+        width: 100%;
+      }
+
+      .header-actions .report-pill {
+        width: 100%;
+        flex: 1 1 100%;
+        gap: 5px;
+        font-size: 10px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      ::view-transition-new(root) {
+        animation: none;
+        clip-path: none;
+      }
+
+      html,
+      body,
+      .school-header,
+      .panel,
+      .panel-heading,
+      .check-card,
+      .additional-card,
+      .control,
+      .submit-bar,
+      .signature-box,
+      .signature-toolbar,
+      .calendar-popover,
+      .calendar-main,
+      .calendar-weekdays,
+      .calendar-day,
+      .language-menu,
+      .gate-menu,
+      .header-tool-button,
+      .status-choice span,
+      .issue-content {
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <script>
+    (function () {
+      try {
+        const theme = localStorage.getItem("vps-inspection-theme");
+        document.documentElement.dataset.theme =
+          theme === "dark" ? "dark" : "light";
+      } catch (_) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
+
+</head>
+
+<body>
+
+  <!-- INLINE SVG ICONS -->
+
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2"/>
+      <path d="M16 3v4M8 3v4M3 10h18M8 14h3M8 17h3"/>
+    </symbol>
+
+    <symbol id="i-camera" viewBox="0 0 24 24">
+      <path d="M14 5h-4l-2 3H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2h-4z"/>
+      <circle cx="12" cy="14" r="3.5"/>
+    </symbol>
+
+    <symbol id="i-clipboard" viewBox="0 0 24 24">
+      <rect x="5" y="4" width="14" height="18" rx="2"/>
+      <path d="M9 4.5h6a1.5 1.5 0 0 0-1.5-1.5h-3A1.5 1.5 0 0 0 9 4.5ZM8.5 11.5l2 2 5-5M8.5 17h7"/>
+    </symbol>
+
+    <symbol id="i-tablet" viewBox="0 0 24 24">
+      <rect x="5" y="2" width="14" height="20" rx="2"/>
+      <path d="M11 18h2"/>
+    </symbol>
+
+    <symbol id="i-battery" viewBox="0 0 24 24">
+      <rect x="2" y="7" width="18" height="10" rx="2"/>
+      <path d="M22 10v4M11 8.5l-2 4h3l-1 3 4-5h-3l1-2z"/>
+    </symbol>
+
+    <symbol id="i-wifi" viewBox="0 0 24 24">
+      <path d="M2 8.8a15.2 15.2 0 0 1 20 0M5.5 12.3a10 10 0 0 1 13 0M9 15.8a4.7 4.7 0 0 1 6 0M12 20h.01"/>
+    </symbol>
+
+    <symbol id="i-layers" viewBox="0 0 24 24">
+      <path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/>
+    </symbol>
+
+    <symbol id="i-touch" viewBox="0 0 24 24">
+      <path d="M8 12V6a2 2 0 0 1 4 0v5-2a2 2 0 0 1 4 0v2a2 2 0 0 1 4 0v5c0 4-2 6-6 6h-1c-2 0-3-1-4-2l-3-4a2 2 0 0 1 3-2l2 2"/>
+    </symbol>
+
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12 4 4L19 6"/>
+    </symbol>
+
+    <symbol id="i-x" viewBox="0 0 24 24">
+      <path d="m18 6-12 12M6 6l12 12"/>
+    </symbol>
+
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+      <path d="m9 12 2 2 4-4"/>
+    </symbol>
+
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="4"/>
+      <path d="M4 21a8 8 0 0 1 16 0"/>
+    </symbol>
+
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="4" y="10" width="16" height="11" rx="2"/>
+      <path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/>
+    </symbol>
+
+    <symbol id="i-message" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/>
+    </symbol>
+
+    <symbol id="i-refresh" viewBox="0 0 24 24">
+      <path d="M20 7v5h-5M4 17v-5h5"/>
+      <path d="M5.6 9A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 12.4-3"/>
+    </symbol>
+
+    <symbol id="i-send" viewBox="0 0 24 24">
+      <path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/>
+    </symbol>
+
+    <symbol id="i-trash" viewBox="0 0 24 24">
+      <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v5M14 11v5"/>
+    </symbol>
+
+    <symbol id="i-building" viewBox="0 0 24 24">
+      <path d="M3 21h18M5 21V5l7-3 7 3v16M9 8h1M14 8h1M9 12h1M14 12h1M10 21v-5h4v5"/>
+    </symbol>
+
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10"/>
+      <path d="M12 11v5M12 8h.01"/>
+    </symbol>
+
+    <symbol id="i-spark" viewBox="0 0 24 24">
+      <path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3ZM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/>
+    </symbol>
+
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m18 6-12 12M6 6l12 12"/>
+    </symbol>
+
+    <symbol id="i-chevron-down" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6"/>
+    </symbol>
+
+    <symbol id="i-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
+    </symbol>
+
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.8 8.8 0 1 0 20.5 15.5Z"/>
+    </symbol>
+
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+    </symbol>
+
+  </svg>
+
+  <!-- HEADER -->
+
+  <header class="school-header">
+    <div class="header-inner">
+
+      <div class="brand">
+        <img
+          class="brand-banner"
+          src="./widenamelogo.jpeg"
+          alt="Vanasthali Public School, Sector 3, Vasundhara, Ghaziabad"
+        >
+      </div>
+
+      <div class="header-actions">
+
+        <div class="header-tools">
+
+          <div class="language-wrap">
+
+            <button
+              type="button"
+              class="header-tool-button"
+              id="languageTrigger"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              aria-controls="languageMenu"
+              aria-label="Choose language"
+            >
+              <svg class="ic">
+                <use href="#i-globe"></use>
+              </svg>
+
+              <span id="languageButtonLabel">EN</span>
+
+              <svg class="ic ic-sm tool-chevron" aria-hidden="true">
+                <use href="#i-chevron-down"></use>
+              </svg>
+            </button>
+
+            <div
+              class="language-menu"
+              id="languageMenu"
+              role="menu"
+              hidden
+            >
+
+              <div class="language-menu-title">
+                Choose Language
+              </div>
+
+              <button
+                type="button"
+                class="language-option"
+                role="menuitemradio"
+                aria-checked="true"
+                data-language="en"
+              >
+                <span>English</span>
+                <span class="language-check">✓</span>
+              </button>
+
+              <button
+                type="button"
+                class="language-option"
+                role="menuitemradio"
+                aria-checked="false"
+                data-language="hi"
+              >
+                <span>हिंदी</span>
+                <span class="language-check">✓</span>
+              </button>
+
+            </div>
+
+          </div>
+
+          <button
+            type="button"
+            class="header-tool-button"
+            id="themeToggle"
+            aria-label="Switch to dark mode"
+            title="Dark Mode"
+          >
+            <svg class="ic" id="themeIcon" aria-hidden="true">
+              <use href="#i-moon"></use>
+            </svg>
+
+            <span id="themeButtonLabel">Dark Mode</span>
+          </button>
+
+        </div>
+
+        <div class="report-pill">
+
+          <svg class="ic ic-lg">
+            <use href="#i-calendar"></use>
+          </svg>
+
+          <span>Weekly Tablet Inspection Report</span>
+
+        </div>
+
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN FORM -->
+
+  <main class="page-shell">
+
+    <form id="inspectionForm" novalidate>
+
+      <div class="top-grid">
+
+        <!-- INSPECTION DETAILS -->
+
+        <section class="panel details-panel">
+
+          <div class="panel-heading">
+
+            <svg class="ic">
+              <use href="#i-calendar"></use>
+            </svg>
+
+            <span>Inspection Details</span>
+
+            <span class="heading-note">ALL FIELDS REQUIRED</span>
+
+          </div>
+
+          <div class="panel-body">
+
+            <div class="details-grid">
+
+              <div class="field">
+
+                <label for="dateTrigger">
+                  Inspection Date <span class="req">*</span>
+                </label>
+
+                <input
+                  type="hidden"
+                  id="inspectionDate"
+                  value=""
+                >
+
+                <button
+                  class="control date-trigger"
+                  type="button"
+                  id="dateTrigger"
+                  aria-haspopup="dialog"
+                  aria-expanded="false"
+                  aria-controls="dateCalendar"
+                >
+
+                  <span
+                    class="date-trigger-value"
+                    id="dateDisplay"
+                  >
+                    Select Date
+                  </span>
+
+                  <svg class="ic" aria-hidden="true">
+                    <use href="#i-calendar"></use>
+                  </svg>
+
+                </button>
+
+              </div>
+
+              <div class="field">
+
+                <label id="gateLabel" for="gateTrigger">
+                  Gate Selection <span class="req">*</span>
+                </label>
+
+                <input
+                  type="hidden"
+                  id="gate"
+                  value=""
+                >
+
+                <button
+                  class="control gate-trigger"
+                  type="button"
+                  id="gateTrigger"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-controls="gateMenu"
+                >
+
+                  <span
+                    class="gate-trigger-value"
+                    id="gateValue"
+                  >
+                    Select Gate
+                  </span>
+
+                  <svg class="ic gate-chevron" aria-hidden="true">
+                    <use href="#i-chevron-down"></use>
+                  </svg>
+
+                </button>
+
+              </div>
+
+              <div class="field">
+
+                <label for="guardName">
+                  Guard Name <span class="req">*</span>
+                </label>
+
+                <input
+                  class="control"
+                  type="text"
+                  id="guardName"
+                  maxlength="80"
+                  autocomplete="name"
+                  placeholder="Enter your full name"
+                  required
+                >
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- LIVE SELFIE -->
+
+        <section class="panel selfie-panel">
+
+          <div class="panel-heading">
+
+            <svg class="ic">
+              <use href="#i-camera"></use>
+            </svg>
+
+            <span>Guard Selfie (Live)</span>
+
+            <span class="req">*</span>
+
+          </div>
+
+          <div class="panel-body">
+
+            <div
+              class="selfie-preview-wrap"
+              id="selfiePreviewWrap"
+            >
+
+              <svg class="ic">
+                <use href="#i-user"></use>
+              </svg>
+
+            </div>
+
+            <div class="selfie-actions">
+
+              <div class="selfie-status" id="selfieStatus">
+                Selfie not captured
+              </div>
+
+              <button
+                type="button"
+                class="btn btn-primary"
+                id="openCameraBtn"
+              >
+                <svg class="ic ic-sm">
+                  <use href="#i-camera"></use>
+                </svg>
+
+                <span>Take Live Selfie</span>
+              </button>
+
+              <button
+                type="button"
+                class="btn btn-light"
+                id="retakeSelfieBtn"
+                hidden
+              >
+                <svg class="ic ic-sm">
+                  <use href="#i-refresh"></use>
+                </svg>
+
+                Retake
+              </button>
+
+              <div class="helper">
+                One clear face must be visible.
+              </div>
+
+            </div>
+
+          </div>
+
+        </section>
+
+      </div>
+
+      <!-- CHECKLIST -->
+
+      <section class="panel checklist-panel">
+
+        <div class="panel-heading">
+
+          <svg class="ic">
+            <use href="#i-clipboard"></use>
+          </svg>
+
+          <span>Tablet Inspection Checklist</span>
+
+          <span class="heading-note">5 CHECKPOINTS</span>
+
+        </div>
+
+        <div class="check-grid" id="checkGrid"></div>
+
+      </section>
+
+      <!-- ADDITIONAL INFORMATION -->
+
+      <section class="panel additional-panel">
+
+        <div class="panel-heading">
+
+          <svg class="ic">
+            <use href="#i-message"></use>
+          </svg>
+
+          <span>Additional Information</span>
+
+        </div>
+
+        <div class="additional-grid">
+
+          <div class="additional-card">
+
+            <div class="question-title">
+              Any Additional Issue Found?
+              <span class="req">*</span>
+            </div>
+
+            <div
+              class="yes-no"
+              role="radiogroup"
+              aria-label="Any additional issue found?"
+            >
+
+              <label class="status-choice">
+                <input
+                  type="radio"
+                  name="additionalIssue"
+                  value="Yes"
+                >
+                <span>Yes</span>
+              </label>
+
+              <label class="status-choice">
+                <input
+                  type="radio"
+                  name="additionalIssue"
+                  value="No"
+                >
+                <span>No</span>
+              </label>
+
+            </div>
+
+            <div
+              class="conditional"
+              id="additionalIssueConditional"
+            >
+
+              <div class="conditional-inner">
+
+                <div class="issue-content">
+
+                  <div class="issue-fields">
+
+                    <div class="field">
+
+                      <label for="additionalIssueDetails">
+                        Issue Details <span class="req">*</span>
+                      </label>
+
+                      <textarea
+                        class="control"
+                        id="additionalIssueDetails"
+                        maxlength="1200"
+                        placeholder="Describe the issue"
+                      ></textarea>
+
+                    </div>
+
+                    <div class="field">
+
+                      <label for="additionalAction">
+                        Action Taken <span class="req">*</span>
+                      </label>
+
+                      <textarea
+                        class="control"
+                        id="additionalAction"
+                        maxlength="1200"
+                        placeholder="Action taken / support required"
+                      ></textarea>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="additional-card">
+
+            <div class="question-title">
+              Any Other Remarks?
+              <span class="req">*</span>
+            </div>
+
+            <div
+              class="yes-no"
+              role="radiogroup"
+              aria-label="Any other remarks?"
+            >
+
+              <label class="status-choice">
+                <input
+                  type="radio"
+                  name="otherRemarks"
+                  value="Yes"
+                >
+                <span>Yes</span>
+              </label>
+
+              <label class="status-choice">
+                <input
+                  type="radio"
+                  name="otherRemarks"
+                  value="No"
+                >
+                <span>No</span>
+              </label>
+
+            </div>
+
+            <div
+              class="conditional"
+              id="otherRemarksConditional"
+            >
+
+              <div class="conditional-inner">
+
+                <div class="issue-content">
+
+                  <div class="field">
+
+                    <label for="otherRemarksDetails">
+                      Additional Remarks <span class="req">*</span>
+                    </label>
+
+                    <textarea
+                      class="control"
+                      id="otherRemarksDetails"
+                      maxlength="1200"
+                      placeholder="Write any additional remarks"
+                    ></textarea>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- GUARD SIGNATURE -->
+
+      <section class="panel signature-panel">
+
+        <div class="panel-heading">
+
+          <svg class="ic">
+            <use href="#i-check"></use>
+          </svg>
+
+          <span>Guard Confirmation &amp; Signature</span>
+
+          <span class="heading-note">
+            SIGN WITH FINGER OR MOUSE
+          </span>
+
+        </div>
+
+        <div class="signature-body">
+
+          <div class="signature-box">
+
+            <div class="signature-toolbar">
+
+              <span>
+                Guard Signature <span class="req">*</span>
+              </span>
+
+              <button
+                type="button"
+                class="btn btn-light"
+                id="clearSignatureBtn"
+              >
+                <svg class="ic ic-sm">
+                  <use href="#i-refresh"></use>
+                </svg>
+
+                Clear
+              </button>
+
+            </div>
+
+            <canvas
+              id="signaturePad"
+              aria-label="Draw your signature here"
+            ></canvas>
+
+            <div class="signature-hint">
+              Use your finger on the tablet screen or mouse to sign.
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- SUBMIT -->
+
+      <div class="submit-bar">
+
+        <button
+          type="button"
+          class="btn btn-light clear-form-btn"
+          id="clearFormBtn"
+        >
+          <svg class="ic ic-sm">
+            <use href="#i-refresh"></use>
+          </svg>
+
+          Clear Form
+        </button>
+
+        <button
+          type="submit"
+          class="btn btn-primary submit-btn"
+          id="submitBtn"
+        >
+          <svg class="ic ic-sm">
+            <use href="#i-send"></use>
+          </svg>
+
+          <span>Submit Report</span>
+        </button>
+
+      </div>
+
+      <div
+        class="form-message"
+        id="formMessage"
+        role="status"
+        aria-live="polite"
+      ></div>
+
+      <div class="privacy-note">
+        Selfie and signature are submitted to the school's private
+        inspection storage. Camera preview is processed on this
+        device for face presence detection.
+      </div>
+
+    </form>
+
+    <div class="footer">
+      VANASTHALI PUBLIC SCHOOL &nbsp;•&nbsp; WEEKLY TABLET INSPECTION
+    </div>
+
+  </main>
+
+  <!-- CAMERA MODAL -->
+
+  <dialog id="cameraDialog">
+
+    <div class="camera-head">
+
+      <strong>
+        <svg class="ic">
+          <use href="#i-camera"></use>
+        </svg>
+        Take Guard Selfie
+      </strong>
+
+      <button
+        type="button"
+        class="btn btn-light"
+        id="closeCameraBtn"
+        aria-label="Close camera"
+      >
+        <svg class="ic ic-sm">
+          <use href="#i-close"></use>
+        </svg>
+      </button>
+
+    </div>
+
+    <div class="camera-stage">
+
+      <video
+        id="cameraVideo"
+        autoplay
+        playsinline
+        muted
+      ></video>
+
+      <div class="face-guide"></div>
+
+    </div>
+
+    <div class="camera-tip">
+      Keep one person's face centred, close to the camera
+      and clearly lit. Remove obstructions from the face.
+    </div>
+
+    <div class="camera-status" id="cameraStatus">
+      Camera is not running.
+    </div>
+
+    <div class="camera-actions">
+
+      <button
+        type="button"
+        class="btn btn-light"
+        id="cancelCameraBtn"
+      >
+        Cancel
+      </button>
+
+      <button
+        type="button"
+        class="btn btn-primary"
+        id="captureSelfieBtn"
+        disabled
+      >
+        <svg class="ic ic-sm">
+          <use href="#i-camera"></use>
+        </svg>
+
+        Capture &amp; Check Face
+      </button>
+
+    </div>
+
+  </dialog>
+
+  <!-- BACKEND TRANSPORT -->
+
+  <iframe
+    name="backendResponseFrame"
+    id="backendResponseFrame"
+    title="Submission response"
+    hidden
+  ></iframe>
+
+  <form
+    id="backendTransport"
+    method="post"
+    target="backendResponseFrame"
+    accept-charset="UTF-8"
+    hidden
+  >
+    <input
+      type="hidden"
+      name="payload"
+      id="backendPayload"
+    >
+  </form>
+
+  <!-- CUSTOM CALENDAR -->
+
+  <div
+    class="calendar-popover"
+    id="dateCalendar"
+    role="dialog"
+    aria-label="Choose inspection date"
+    hidden
+  >
+
+    <nav
+      class="calendar-months"
+      id="calendarMonths"
+      aria-label="Months"
+    ></nav>
+
+    <div class="calendar-main">
+
+      <div class="calendar-toolbar">
+
+        <button
+          class="calendar-nav"
+          type="button"
+          id="calendarPrev"
+          aria-label="Previous month"
+        >‹</button>
+
+        <div
+          class="calendar-month-title"
+          id="calendarMonthTitle"
+        >
+          December
+        </div>
+
+        <select
+          class="calendar-year"
+          id="calendarYear"
+          aria-label="Calendar year"
+        ></select>
+
+        <button
+          class="calendar-nav"
+          type="button"
+          id="calendarNext"
+          aria-label="Next month"
+        >›</button>
+
+      </div>
+
+      <div class="calendar-weekdays" aria-hidden="true">
+        <span>Sun</span>
+        <span>Mon</span>
+        <span>Tue</span>
+        <span>Wed</span>
+        <span>Thu</span>
+        <span>Fri</span>
+        <span>Sat</span>
+      </div>
+
+      <div
+        class="calendar-days"
+        id="calendarDays"
+        role="grid"
+        aria-label="Calendar dates"
+      ></div>
+
+      <div class="calendar-footer">
+
+        <button
+          class="calendar-footer-month"
+          type="button"
+          id="calendarSelectedMonth"
+        >Dec</button>
+
+        <button
+          class="calendar-today"
+          type="button"
+          id="calendarToday"
+        >Today</button>
+
+        <button
+          type="button"
+          id="calendarClear"
+        >Clear</button>
+
+        <button
+          class="calendar-cancel"
+          type="button"
+          id="calendarCancel"
+        >Cancel</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- CUSTOM GATE MENU -->
+
+  <div
+    class="gate-menu"
+    id="gateMenu"
+    role="listbox"
+    aria-labelledby="gateLabel"
+    hidden
+  >
+
+    <button
+      class="gate-option"
+      type="button"
+      role="option"
+      data-value="Gate 1"
+      aria-selected="false"
+    >
+      <span>Gate 1</span>
+    </button>
+
+    <button
+      class="gate-option"
+      type="button"
+      role="option"
+      data-value="Gate 2"
+      aria-selected="false"
+    >
+      <span>Gate 2</span>
+    </button>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+    "use strict";
+
+    /*
+      IMPORTANT:
+      Replace this value with the deployed Google Apps Script
+      Web App URL ending with /exec.
+    */
+
+    const APPS_SCRIPT_URL =
+      "https://script.google.com/macros/s/AKfycbzDVDvab2apviie9dvlfYWGyheCUSzTYw1f4svH7dmuBMkUBegELVKoxovGLNQSGYBi/exec";
+
+    const CHECKPOINTS = [
+      {
+        key: "tabPower",
+        label: "Tab ON / Power Working",
+        icon: "i-tablet"
+      },
+      {
+        key: "battery",
+        label: "Battery / Charging",
+        icon: "i-battery"
+      },
+      {
+        key: "internet",
+        label: "Internet Connection",
+        icon: "i-wifi"
+      },
+      {
+        key: "erpApp",
+        label: "School ERP App / Login",
+        icon: "i-layers"
+      },
+      {
+        key: "touchScreen",
+        label: "Touch Screen / Display",
+        icon: "i-touch"
+      }
+    ];
+
+    const $ = (id) => document.getElementById(id);
+
+    const form = $("inspectionForm");
+    const checkGrid = $("checkGrid");
+    const messageBox = $("formMessage");
+    const submitBtn = $("submitBtn");
+    const transport = $("backendTransport");
+    const transportFrame = $("backendResponseFrame");
+    const backendPayload = $("backendPayload");
+
+    let selfieDataUrl = "";
+    let faceCheckResult = null;
+    let faceDetectorPromise = null;
+    let cameraStream = null;
+    let isSubmitting = false;
+    let pendingRequestId = "";
+    let pendingTimeout = null;
+
+    /* PAYMENT-STYLE SUBMISSION OVERLAY */
+
+    const submissionOverlay = (() => {
+
+      const style = document.createElement("style");
+
+      style.textContent = `
+        #vpsSubmissionOverlay {
+          position: fixed;
+          inset: 0;
+          z-index: 999999;
+          display: grid;
+          place-items: center;
+          padding: 20px;
+          background: rgba(10, 29, 55, .42);
+          backdrop-filter: blur(7px);
+          -webkit-backdrop-filter: blur(7px);
+        }
+
+        #vpsSubmissionOverlay[hidden] {
+          display: none !important;
+        }
+
+        .vps-submission-card {
+          width: min(360px, 100%);
+          padding: 34px 26px 30px;
+          text-align: center;
+          background: #fff;
+          border: 1px solid #e1e8f0;
+          border-radius: 20px;
+          box-shadow: 0 22px 70px rgba(8, 30, 62, .24);
+          animation: vpsCardEnter .3s ease both;
+        }
+
+        .vps-submission-icon {
+          width: 82px;
+          height: 82px;
+          margin: 0 auto 20px;
+          display: grid;
+          place-items: center;
+        }
+
+        .vps-submission-spinner {
+          width: 66px;
+          height: 66px;
+          border: 5px solid #e5edf8;
+          border-top-color: #174a87;
+          border-right-color: #347fe9;
+          border-radius: 50%;
+          animation: vpsSpin .8s linear infinite;
+        }
+
+        .vps-submission-check {
+          display: none;
+          width: 82px;
+          height: 82px;
+          overflow: visible;
+        }
+
+        .vps-submission-check circle {
+          fill: none;
+          stroke: #20a46b;
+          stroke-width: 4;
+          stroke-dasharray: 220;
+          stroke-dashoffset: 220;
+          animation: vpsDrawCircle .65s ease forwards;
+        }
+
+        .vps-submission-check path {
+          fill: none;
+          stroke: #20a46b;
+          stroke-width: 5;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+          stroke-dasharray: 55;
+          stroke-dashoffset: 55;
+          animation: vpsDrawTick .45s .55s ease forwards;
+        }
+
+        #vpsSubmissionOverlay[data-state="success"]
+          .vps-submission-spinner {
+          display: none;
+        }
+
+        #vpsSubmissionOverlay[data-state="success"]
+          .vps-submission-check {
+          display: block;
+        }
+
+        #vpsSubmissionOverlay strong {
+          display: block;
+          margin-bottom: 9px;
+          color: #183b68;
+          font-size: 20px;
+          font-weight: 800;
+        }
+
+        #vpsSubmissionOverlay p {
+          margin: 0;
+          color: #687b93;
+          font-size: 13px;
+          line-height: 1.6;
+        }
+
+        .vps-submission-note {
+          display: block;
+          margin-top: 20px;
+          color: #8a98a9;
+          font-size: 10px;
+          font-weight: 750;
+          letter-spacing: 1px;
+        }
+
+        @keyframes vpsSpin {
+          to { transform: rotate(360deg); }
+        }
+
+        @keyframes vpsDrawCircle {
+          to { stroke-dashoffset: 0; }
+        }
+
+        @keyframes vpsDrawTick {
+          to { stroke-dashoffset: 0; }
+        }
+
+        @keyframes vpsCardEnter {
+          from {
+            opacity: 0;
+            transform: translateY(10px) scale(.97);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .vps-submission-spinner {
+            animation-duration: 2s;
+          }
+        }
+      `;
+
+      document.head.appendChild(style);
+
+      const overlay = document.createElement("div");
+      overlay.id = "vpsSubmissionOverlay";
+      overlay.hidden = true;
+      overlay.setAttribute("role", "dialog");
+      overlay.setAttribute("aria-modal", "true");
+      overlay.setAttribute("aria-live", "assertive");
+
+      overlay.innerHTML = `
+        <div class="vps-submission-card">
+          <div class="vps-submission-icon">
+            <div class="vps-submission-spinner"></div>
+
+            <svg class="vps-submission-check" viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="34"></circle>
+              <path d="M22 41 L34 53 L59 27"></path>
+            </svg>
+          </div>
+
+          <strong id="vpsSubmissionTitle">Submitting report...</strong>
+
+          <p id="vpsSubmissionDescription">
+            Please keep this page open while your inspection is being saved.
+          </p>
+
+          <span class="vps-submission-note">
+            VANASTHALI PUBLIC SCHOOL
+          </span>
+        </div>
+      `;
+
+      document.body.appendChild(overlay);
+      return overlay;
+
+    })();
+
+    const originalBodyOverflow = document.body.style.overflow;
+
+    function showSubmissionOverlay(state) {
+
+      const states = {
+        loading: [
+          "Submitting report...",
+          "Please keep this page open while your inspection is being saved."
+        ],
+        waiting: [
+          "Almost there...",
+          "The report may already be saved. Waiting for secure confirmation. Do not resubmit."
+        ],
+        success: [
+          "Report submitted!",
+          "Your inspection report has been saved successfully."
+        ]
+      };
+
+      const copy = states[state] || states.loading;
+
+      submissionOverlay.dataset.state = state;
+      submissionOverlay.querySelector("#vpsSubmissionTitle").textContent = copy[0];
+      submissionOverlay.querySelector("#vpsSubmissionDescription").textContent = copy[1];
+
+      submissionOverlay.hidden = false;
+      document.body.style.overflow = "hidden";
+
+    }
+
+    function hideSubmissionOverlay() {
+
+      submissionOverlay.hidden = true;
+      document.body.style.overflow = originalBodyOverflow;
+
+    }
+
+
+    /* LOCAL DATE */
+
+    function localISODate() {
+      const d = new Date();
+
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+
+    function icon(name, extraClass = "") {
+      return `<svg class="ic ${extraClass}" aria-hidden="true"><use href="#${name}"></use></svg>`;
+    }
+
+    /* -------------------------------------------------------
+       CUSTOM CALENDAR
+    ------------------------------------------------------- */
+
+    const dateCalendar = $("dateCalendar");
+    const dateTrigger = $("dateTrigger");
+    const dateDisplay = $("dateDisplay");
+    const calendarMonths = $("calendarMonths");
+    const calendarDays = $("calendarDays");
+    const calendarYear = $("calendarYear");
+
+    const monthNames = [
+      "January", "February", "March", "April",
+      "May", "June", "July", "August",
+      "September", "October", "November", "December"
+    ];
+
+    const monthShort = [
+      "Jan", "Feb", "Mar", "Apr",
+      "May", "Jun", "Jul", "Aug",
+      "Sep", "Oct", "Nov", "Dec"
+    ];
+
+    const todayISO = localISODate();
+
+    let calendarView = new Date();
+    let calendarPreviousValue = "";
+
+    function parseISODate(value) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value || "")) {
+        return null;
+      }
+
+      const [year, month, day] = value.split("-").map(Number);
+
+      const date = new Date(year, month - 1, day);
+
+      return (
+        date.getFullYear() === year &&
+        date.getMonth() === month - 1 &&
+        date.getDate() === day
+      ) ? date : null;
+    }
+
+    function toISODate(date) {
+      return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+    }
+
+    function formatDisplayDate(value) {
+      const date = parseISODate(value);
+
+      if (!date) {
+        return "Select Date";
+      }
+
+      return `${String(date.getDate()).padStart(2, "0")}/${String(date.getMonth() + 1).padStart(2, "0")}/${date.getFullYear()}`;
+    }
+
+    function syncDateDisplay() {
+      const value = $("inspectionDate").value;
+
+      dateDisplay.textContent = formatDisplayDate(value);
+
+      dateDisplay.classList.toggle(
+        "is-placeholder",
+        !value
+      );
+    }
+
+    function buildCalendarMonths() {
+      calendarMonths.replaceChildren();
+
+      monthShort.forEach((month, index) => {
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+        button.className = "calendar-month";
+        button.textContent = month;
+        button.dataset.month = String(index);
+
+        button.addEventListener("click", () => {
+          calendarView.setMonth(index);
+          renderCalendar();
+        });
+
+        calendarMonths.appendChild(button);
+
+      });
+    }
+
+    function buildCalendarYears() {
+      const fragment = document.createDocumentFragment();
+
+      for (let year = 1970; year <= 2100; year += 1) {
+
+        const option = document.createElement("option");
+
+        option.value = String(year);
+        option.textContent = String(year);
+
+        fragment.appendChild(option);
+      }
+
+      calendarYear.replaceChildren(fragment);
+    }
+
+    function renderCalendar() {
+
+      const year = calendarView.getFullYear();
+      const month = calendarView.getMonth();
+
+      $("calendarMonthTitle").textContent = monthNames[month];
+
+      calendarYear.value = String(year);
+
+      $("calendarSelectedMonth").textContent = monthShort[month];
+
+      calendarMonths.querySelectorAll(".calendar-month").forEach(button => {
+
+        const isActive =
+          Number(button.dataset.month) === month;
+
+        button.classList.toggle("active", isActive);
+
+        button.setAttribute(
+          "aria-pressed",
+          String(isActive)
+        );
+
+      });
+
+      const firstDay = new Date(year, month, 1);
+
+      const startDate = new Date(
+        year,
+        month,
+        1 - firstDay.getDay()
+      );
+
+      const selectedISO = $("inspectionDate").value;
+
+      const fragment = document.createDocumentFragment();
+
+      for (let index = 0; index < 42; index += 1) {
+
+        const day = new Date(
+          startDate.getFullYear(),
+          startDate.getMonth(),
+          startDate.getDate() + index
+        );
+
+        const iso = toISODate(day);
+
+        const button = document.createElement("button");
+
+        button.type = "button";
+        button.className = "calendar-day";
+        button.textContent = String(day.getDate());
+        button.dataset.date = iso;
+
+        button.setAttribute("role", "gridcell");
+
+        button.setAttribute(
+          "aria-label",
+          day.toLocaleDateString("en-GB", {
+            day: "numeric",
+            month: "long",
+            year: "numeric"
+          })
+        );
+
+        if (day.getMonth() !== month) {
+          button.classList.add("outside");
+        }
+
+        if (iso === todayISO) {
+          button.classList.add("today");
+        }
+
+        if (iso === selectedISO) {
+
+          button.classList.add("selected");
+
+          button.setAttribute("aria-pressed", "true");
+
+        } else {
+
+          button.setAttribute("aria-pressed", "false");
+
+        }
+
+        fragment.appendChild(button);
+      }
+
+      calendarDays.replaceChildren(fragment);
+    }
+
+    function positionFixedPopover(
+      element,
+      anchor,
+      preferredWidth,
+      gap = 7
+    ) {
+
+      const rect = anchor.getBoundingClientRect();
+
+      const width = Math.min(
+        preferredWidth,
+        window.innerWidth - 16
+      );
+
+      element.style.width = `${width}px`;
+
+      element.hidden = false;
+
+      element.style.left = "8px";
+      element.style.top = "8px";
+
+      const popRect = element.getBoundingClientRect();
+
+      const left = Math.max(
+        8,
+        Math.min(
+          rect.left,
+          window.innerWidth - popRect.width - 8
+        )
+      );
+
+      let top = rect.bottom + gap;
+
+      if (top + popRect.height > window.innerHeight - 8) {
+        top = rect.top - popRect.height - gap;
+      }
+
+      top = Math.max(
+        8,
+        Math.min(
+          top,
+          window.innerHeight - popRect.height - 8
+        )
+      );
+
+      element.style.left = `${left}px`;
+      element.style.top = `${top}px`;
+    }
+
+    function openCalendar() {
+
+      closeGateMenu();
+
+      calendarPreviousValue = $("inspectionDate").value;
+
+      const selected =
+        parseISODate(calendarPreviousValue) || new Date();
+
+      calendarView = new Date(
+        selected.getFullYear(),
+        selected.getMonth(),
+        1
+      );
+
+      renderCalendar();
+
+      positionFixedPopover(
+        dateCalendar,
+        dateTrigger,
+        520,
+        7
+      );
+
+      dateTrigger.setAttribute("aria-expanded", "true");
+
+      const selectedButton =
+        calendarDays.querySelector(".calendar-day.selected") ||
+        calendarDays.querySelector(".calendar-day.today");
+
+      if (selectedButton) {
+        selectedButton.focus({ preventScroll: true });
+      }
+    }
+
+    function closeCalendar(restoreFocus = false) {
+
+      dateCalendar.hidden = true;
+
+      dateTrigger.setAttribute("aria-expanded", "false");
+
+      if (restoreFocus) {
+        dateTrigger.focus({ preventScroll: true });
+      }
+    }
+
+    function setDateValue(value) {
+
+      $("inspectionDate").value = value;
+
+      syncDateDisplay();
+
+      renderCalendar();
+
+      closeCalendar(true);
+    }
+
+    dateTrigger.addEventListener("click", () => {
+
+      if (dateCalendar.hidden) {
+        openCalendar();
+      } else {
+        closeCalendar();
+      }
+
+    });
+
+    dateCalendar.addEventListener("click", event => {
+
+      const dateButton = event.target.closest("[data-date]");
+
+      if (dateButton) {
+        setDateValue(dateButton.dataset.date);
+        return;
+      }
+
+      if (event.target.closest("#calendarPrev")) {
+
+        calendarView.setMonth(
+          calendarView.getMonth() - 1
+        );
+
+        renderCalendar();
+
+      } else if (event.target.closest("#calendarNext")) {
+
+        calendarView.setMonth(
+          calendarView.getMonth() + 1
+        );
+
+        renderCalendar();
+
+      } else if (event.target.closest("#calendarToday")) {
+
+        setDateValue(todayISO);
+
+      } else if (event.target.closest("#calendarClear")) {
+
+        setDateValue("");
+
+      } else if (event.target.closest("#calendarCancel")) {
+
+        $("inspectionDate").value = calendarPreviousValue;
+
+        syncDateDisplay();
+
+        closeCalendar(true);
+
+      } else if (event.target.closest("#calendarSelectedMonth")) {
+
+        calendarView = new Date();
+
+        calendarView.setDate(1);
+
+        renderCalendar();
+
+      }
+
+    });
+
+    calendarYear.addEventListener("change", () => {
+
+      calendarView.setFullYear(
+        Number(calendarYear.value)
+      );
+
+      renderCalendar();
+
+    });
+
+    buildCalendarMonths();
+    buildCalendarYears();
+
+    $("inspectionDate").value = localISODate();
+
+    syncDateDisplay();
+
+    renderCalendar();
+
+    /* -------------------------------------------------------
+       CUSTOM GATE DROPDOWN
+    ------------------------------------------------------- */
+
+    const gateTrigger = $("gateTrigger");
+    const gateMenu = $("gateMenu");
+
+    function openGateMenu() {
+
+      closeCalendar();
+
+      positionFixedPopover(
+        gateMenu,
+        gateTrigger,
+        Math.max(
+          180,
+          gateTrigger.getBoundingClientRect().width
+        ),
+        5
+      );
+
+      gateTrigger.setAttribute("aria-expanded", "true");
+
+      const selected = [
+        ...gateMenu.querySelectorAll(".gate-option")
+      ].find(
+        option => option.dataset.value === $("gate").value
+      );
+
+      (
+        selected ||
+        gateMenu.querySelector(".gate-option")
+      )?.focus({ preventScroll: true });
+    }
+
+    function closeGateMenu(restoreFocus = false) {
+
+      gateMenu.hidden = true;
+
+      gateTrigger.setAttribute("aria-expanded", "false");
+
+      if (restoreFocus) {
+        gateTrigger.focus({ preventScroll: true });
+      }
+    }
+
+    function setGateValue(value, restoreFocus = true) {
+
+      $("gate").value = value;
+
+      $("gateValue").textContent =
+        value || "Select Gate";
+
+      gateMenu.querySelectorAll(".gate-option").forEach(option => {
+
+        option.setAttribute(
+          "aria-selected",
+          String(option.dataset.value === value)
+        );
+
+      });
+
+      closeGateMenu(restoreFocus);
+    }
+
+    gateTrigger.addEventListener("click", () => {
+
+      if (gateMenu.hidden) {
+        openGateMenu();
+      } else {
+        closeGateMenu();
+      }
+
+    });
+
+    gateMenu.addEventListener("click", event => {
+
+      const option = event.target.closest(".gate-option");
+
+      if (option) {
+        setGateValue(option.dataset.value);
+      }
+
+    });
+
+    gateMenu.addEventListener("keydown", event => {
+
+      const options = [
+        ...gateMenu.querySelectorAll(".gate-option")
+      ];
+
+      const currentIndex =
+        options.indexOf(document.activeElement);
+
+      if (event.key === "Escape") {
+
+        event.preventDefault();
+
+        closeGateMenu(true);
+
+      } else if (
+        event.key === "ArrowDown" ||
+        event.key === "ArrowUp"
+      ) {
+
+        event.preventDefault();
+
+        const delta =
+          event.key === "ArrowDown" ? 1 : -1;
+
+        options[
+          (currentIndex + delta + options.length) %
+          options.length
+        ]?.focus();
+
+      }
+
+    });
+
+    /* CLOSE POPOVERS WHEN CLICKING OUTSIDE */
+
+    document.addEventListener("pointerdown", event => {
+
+      if (
+        !dateCalendar.hidden &&
+        !dateCalendar.contains(event.target) &&
+        !dateTrigger.contains(event.target)
+      ) {
+        closeCalendar();
+      }
+
+      if (
+        !gateMenu.hidden &&
+        !gateMenu.contains(event.target) &&
+        !gateTrigger.contains(event.target)
+      ) {
+        closeGateMenu();
+      }
+
+    });
+
+    document.addEventListener("keydown", event => {
+
+      if (event.key === "Escape") {
+
+        if (!dateCalendar.hidden) {
+          closeCalendar(true);
+        }
+
+        if (!gateMenu.hidden) {
+          closeGateMenu(true);
+        }
+
+      }
+
+    });
+
+    window.addEventListener("resize", () => {
+
+      if (!dateCalendar.hidden) {
+        positionFixedPopover(
+          dateCalendar,
+          dateTrigger,
+          520,
+          7
+        );
+      }
+
+      if (!gateMenu.hidden) {
+        positionFixedPopover(
+          gateMenu,
+          gateTrigger,
+          Math.max(
+            180,
+            gateTrigger.getBoundingClientRect().width
+          ),
+          5
+        );
+      }
+
+    });
+
+    window.addEventListener("scroll", () => {
+
+      if (!dateCalendar.hidden) {
+        closeCalendar();
+      }
+
+      if (!gateMenu.hidden) {
+        closeGateMenu();
+      }
+
+    }, true);
+
+    /* -------------------------------------------------------
+       CHECKLIST GENERATION
+    ------------------------------------------------------- */
+
+    function buildChecklist() {
+
+      const fragment = document.createDocumentFragment();
+
+      CHECKPOINTS.forEach((item, index) => {
+
+        const card = document.createElement("article");
+
+        card.className = "check-card";
+        card.dataset.key = item.key;
+
+        card.innerHTML = `
+          <div class="check-topline">
+
+            <span class="check-number">${index + 1}</span>
+
+            ${icon(item.icon, "check-icon")}
+
+            <strong class="check-name"></strong>
+
+            <div
+              class="status-group"
+              role="radiogroup"
+              aria-label="Inspection status"
+            ></div>
+
+          </div>
+
+          <div class="inline-issue">
+
+            <div class="inline-issue-inner">
+
+              <div class="issue-content">
+
+                <div class="issue-kicker">
+                  ${icon("i-info", "ic-sm")}
+                  Explain the problem
+                </div>
+
+                <div class="issue-fields">
+
+                  <div class="field">
+
+                    <label>
+                      What exactly is not working?
+                      <span class="req">*</span>
+                    </label>
+
+                    <textarea
+                      class="control issue-detail"
+                      maxlength="1200"
+                      placeholder="Describe the problem"
+                    ></textarea>
+
+                  </div>
+
+                  <div class="field">
+
+                    <label>
+                      Action Taken / Support Required
+                    </label>
+
+                    <textarea
+                      class="control issue-action"
+                      maxlength="1200"
+                      placeholder="Mention action taken or support required"
+                    ></textarea>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        `;
+
+        card.querySelector(".check-name").textContent =
+          item.label;
+
+        const statusGroup =
+          card.querySelector(".status-group");
+
+        ["Working", "Not Working"].forEach(status => {
+
+          const label = document.createElement("label");
+
+          label.className = "status-choice";
+
+          const radio = document.createElement("input");
+
+          radio.type = "radio";
+          radio.name = `status_${item.key}`;
+          radio.value = status;
+          radio.required = true;
+
+          const text = document.createElement("span");
+
+          text.innerHTML =
+            status === "Working"
+              ? `${icon("i-check", "ic-sm")} Working`
+              : `${icon("i-x", "ic-sm")} Not Working`;
+
+          label.append(radio, text);
+
+          statusGroup.appendChild(label);
+
+          radio.addEventListener("change", () => {
+            updateCheckpoint(card, status);
+          });
+
+        });
+
+        fragment.appendChild(card);
+
+      });
+
+      checkGrid.appendChild(fragment);
+    }
+
+    function updateCheckpoint(card, status) {
+
+      const isIssue = status === "Not Working";
+
+      card.classList.toggle(
+        "is-working",
+        !isIssue
+      );
+
+      card.classList.toggle(
+        "is-not-working",
+        isIssue
+      );
+
+      card.querySelector(".inline-issue")
+        .classList.toggle("open", isIssue);
+
+      card.querySelector(".issue-detail").required =
+        isIssue;
+
+      if (!isIssue) {
+
+        card.querySelector(".issue-detail").value = "";
+
+        card.querySelector(".issue-action").value = "";
+
+      }
+    }
+
+    buildChecklist();
+
+    /* -------------------------------------------------------
+       CONDITIONAL YES / NO FIELDS
+    ------------------------------------------------------- */
+
+    function bindConditionalRadio(
+      groupName,
+      boxId,
+      requiredIds
+    ) {
+
+      document.querySelectorAll(
+        `input[name="${groupName}"]`
+      ).forEach(radio => {
+
+        radio.addEventListener("change", () => {
+
+          const show =
+            radio.value === "Yes" &&
+            radio.checked;
+
+          $(boxId).classList.toggle(
+            "open",
+            show
+          );
+
+          requiredIds.forEach(id => {
+            $(id).required = show;
+          });
+
+          if (!show) {
+            requiredIds.forEach(id => {
+              $(id).value = "";
+            });
+          }
+
+        });
+
+      });
+
+    }
+
+    bindConditionalRadio(
+      "additionalIssue",
+      "additionalIssueConditional",
+      [
+        "additionalIssueDetails",
+        "additionalAction"
+      ]
+    );
+
+    bindConditionalRadio(
+      "otherRemarks",
+      "otherRemarksConditional",
+      ["otherRemarksDetails"]
+    );
+
+    function selectedRadio(name) {
+
+      return (
+        document.querySelector(
+          `input[name="${name}"]:checked`
+        )?.value || ""
+      );
+
+    }
+
+    /* -------------------------------------------------------
+       FORM MESSAGES
+    ------------------------------------------------------- */
+
+    function showMessage(text, type) {
+
+      messageBox.textContent = text;
+
+      messageBox.className =
+        `form-message show ${type}`;
+
+      messageBox.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+      });
+
+    }
+
+    function hideMessage() {
+
+      messageBox.textContent = "";
+
+      messageBox.className = "form-message";
+
+    }
+
+    /* -------------------------------------------------------
+       CAMERA
+    ------------------------------------------------------- */
+
+    function stopCamera() {
+
+      if (cameraStream) {
+
+        cameraStream.getTracks().forEach(track => {
+          track.stop();
+        });
+
+        cameraStream = null;
+      }
+
+      $("cameraVideo").srcObject = null;
+
+      $("captureSelfieBtn").disabled = true;
+    }
+
+    async function openCamera() {
+
+      hideMessage();
+
+      if (typeof $("cameraDialog").showModal !== "function") {
+
+        showMessage(
+          "This browser does not support the camera dialog. Please use an up-to-date Safari or Chrome browser.",
+          "error"
+        );
+
+        return;
+      }
+
+      if (!navigator.mediaDevices?.getUserMedia) {
+
+        showMessage(
+          "Camera access requires HTTPS. Open the HTTPS website or localhost in a supported browser.",
+          "error"
+        );
+
+        return;
+      }
+
+      try {
+
+        cameraStream =
+          await navigator.mediaDevices.getUserMedia({
+
+            audio: false,
+
+            video: {
+              facingMode: {
+                ideal: "user"
+              },
+              width: {
+                ideal: 1280
+              },
+              height: {
+                ideal: 720
+              }
+            }
+
+          });
+
+        $("cameraVideo").srcObject = cameraStream;
+
+        await $("cameraVideo").play();
+
+        $("cameraStatus").textContent =
+          "Camera ready. Centre your face inside the guide.";
+
+        $("captureSelfieBtn").disabled = false;
+
+        $("cameraDialog").showModal();
+
+      } catch (error) {
+
+        stopCamera();
+
+        showMessage(
+          "Camera permission was not granted or the camera is unavailable. Allow camera access in the browser and try again.",
+          "error"
+        );
+
+      }
+
+    }
+
+    $("openCameraBtn").addEventListener(
+      "click",
+      openCamera
+    );
+
+    $("retakeSelfieBtn").addEventListener(
+      "click",
+      openCamera
+    );
+
+    $("closeCameraBtn").addEventListener(
+      "click",
+      () => {
+        stopCamera();
+        $("cameraDialog").close();
+      }
+    );
+
+    $("cancelCameraBtn").addEventListener(
+      "click",
+      () => {
+        stopCamera();
+        $("cameraDialog").close();
+      }
+    );
+
+    $("cameraDialog").addEventListener(
+      "cancel",
+      stopCamera
+    );
+
+    $("cameraDialog").addEventListener(
+      "close",
+      stopCamera
+    );
+
+    /* -------------------------------------------------------
+       FACE DETECTION
+    ------------------------------------------------------- */
+
+    async function getFaceDetector() {
+
+      if (!faceDetectorPromise) {
+
+        faceDetectorPromise = (async () => {
+
+          const {
+            FaceDetector
+          } = await import(
+            "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision/vision_bundle.mjs"
+          );
+
+          return FaceDetector.createFromOptions({
+
+            baseOptions: {
+
+              modelAssetPath:
+                "https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite",
+
+              delegate: "CPU"
+
+            },
+
+            runningMode: "IMAGE",
+
+            minDetectionConfidence: 0.68
+
+          });
+
+        })().catch(error => {
+
+          faceDetectorPromise = null;
+
+          throw error;
+
+        });
+
+      }
+
+      return faceDetectorPromise;
+    }
+
+    function validateFaceDetection(
+      result,
+      width,
+      height
+    ) {
+
+      const detections =
+        result?.detections || [];
+
+      if (detections.length !== 1) {
+
+        return {
+          ok: false,
+          message:
+            detections.length === 0
+              ? "No face detected. Keep your face clearly visible and capture again."
+              : "More than one face detected. Only the guard should be visible."
+        };
+
+      }
+
+      const detection = detections[0];
+
+      const confidence = Number(
+        detection.categories?.[0]?.score || 0
+      );
+
+      const box = detection.boundingBox;
+
+      if (
+        !box ||
+        !Number.isFinite(box.width) ||
+        !Number.isFinite(box.height)
+      ) {
+
+        return {
+          ok: false,
+          message: "Face could not be verified. Please capture again."
+        };
+
+      }
+
+      const widthRatio = box.width / width;
+
+      const heightRatio = box.height / height;
+
+      const centerX =
+        (box.originX + box.width / 2) / width;
+
+      const centerY =
+        (box.originY + box.height / 2) / height;
+
+      if (
+        confidence < 0.68 ||
+        widthRatio < 0.14 ||
+        heightRatio < 0.18
+      ) {
+
+        return {
+          ok: false,
+          message: "Face is too small or unclear. Move closer to the camera and use better lighting."
+        };
+
+      }
+
+      if (
+        centerX < 0.18 ||
+        centerX > 0.82 ||
+        centerY < 0.12 ||
+        centerY > 0.88
+      ) {
+
+        return {
+          ok: false,
+          message: "Keep your face centred inside the guide and capture again."
+        };
+
+      }
+
+      return {
+        ok: true,
+        faceCount: 1,
+        confidence,
+        widthRatio,
+        heightRatio
+      };
+
+    }
+
+    /* CAPTURE SELFIE */
+
+    $("captureSelfieBtn").addEventListener(
+      "click",
+      async () => {
+
+        const video = $("cameraVideo");
+
+        if (
+          !video.videoWidth ||
+          !video.videoHeight
+        ) {
+
+          $("cameraStatus").textContent =
+            "Camera is still starting. Please wait a moment.";
+
+          return;
+        }
+
+        const captureButton =
+          $("captureSelfieBtn");
+
+        captureButton.disabled = true;
+
+        captureButton.innerHTML =
+          `${icon("i-spark", "ic-sm")} Checking face...`;
+
+        $("cameraStatus").textContent =
+          "Loading face detector and checking the captured image on this device...";
+
+        try {
+
+          const maxWidth = 720;
+
+          const scale = Math.min(
+            1,
+            maxWidth / video.videoWidth
+          );
+
+          const width = Math.round(
+            video.videoWidth * scale
+          );
+
+          const height = Math.round(
+            video.videoHeight * scale
+          );
+
+          const snapshot =
+            document.createElement("canvas");
+
+          snapshot.width = width;
+          snapshot.height = height;
+
+          const context = snapshot.getContext(
+            "2d",
+            { willReadFrequently: true }
+          );
+
+          if (!context) {
+            throw new Error("Canvas context unavailable.");
+          }
+
+          context.translate(width, 0);
+
+          context.scale(-1, 1);
+
+          context.drawImage(
+            video,
+            0,
+            0,
+            width,
+            height
+          );
+
+          const detector =
+            await getFaceDetector();
+
+          const result =
+            detector.detect(snapshot);
+
+          const faceResult =
+            validateFaceDetection(
+              result,
+              width,
+              height
+            );
+
+          if (!faceResult.ok) {
+
+            $("cameraStatus").textContent =
+              faceResult.message;
+
+            captureButton.disabled = false;
+
+            captureButton.innerHTML =
+              `${icon("i-camera", "ic-sm")} Capture &amp; Check Face`;
+
+            return;
+          }
+
+          selfieDataUrl =
+            snapshot.toDataURL(
+              "image/jpeg",
+              0.76
+            );
+
+          faceCheckResult = {
+
+            passed: true,
+
+            faceCount: faceResult.faceCount,
+
+            confidence: faceResult.confidence,
+
+            widthRatio: faceResult.widthRatio,
+
+            heightRatio: faceResult.heightRatio
+
+          };
+
+          const preview =
+            document.createElement("img");
+
+          preview.className = "selfie-preview";
+
+          preview.alt = "Captured guard selfie";
+
+          preview.src = selfieDataUrl;
+
+          $("selfiePreviewWrap").replaceChildren(
+            preview
+          );
+
+          $("selfieStatus").textContent =
+            "Face detected • Selfie ready";
+
+          $("selfieStatus").className =
+            "selfie-status ok";
+
+          $("openCameraBtn").hidden = true;
+
+          $("retakeSelfieBtn").hidden = false;
+
+          $("cameraStatus").textContent =
+            "One clear face detected. Selfie accepted.";
+
+          stopCamera();
+
+          $("cameraDialog").close();
+
+        } catch (error) {
+
+          console.error(
+            "Face detection error:",
+            error
+          );
+
+          $("cameraStatus").textContent =
+            "Face verification could not load. Check the internet connection and try again. Submission remains disabled until the face check succeeds.";
+
+          captureButton.disabled = false;
+
+          captureButton.innerHTML =
+            `${icon("i-camera", "ic-sm")} Capture &amp; Check Face`;
+
+        }
+
+      }
+    );
+
+    /* -------------------------------------------------------
+       SIGNATURE PAD
+    ------------------------------------------------------- */
+
+    const signatureCanvas =
+      $("signaturePad");
+
+    const signatureContext =
+      signatureCanvas.getContext("2d");
+
+    let signatureDrawing = false;
+
+    let signatureHasInk = false;
+
+    function resizeSignatureCanvas(preserve = true) {
+
+      let previous = null;
+
+      if (preserve && signatureHasInk) {
+
+        previous =
+          signatureCanvas.toDataURL("image/png");
+
+      }
+
+      const rect =
+        signatureCanvas.getBoundingClientRect();
+
+      const ratio = Math.max(
+        1,
+        Math.min(
+          window.devicePixelRatio || 1,
+          2
+        )
+      );
+
+      signatureCanvas.width =
+        Math.round(rect.width * ratio);
+
+      signatureCanvas.height =
+        Math.round(rect.height * ratio);
+
+      signatureContext.setTransform(
+        ratio,
+        0,
+        0,
+        ratio,
+        0,
+        0
+      );
+
+      signatureContext.lineWidth = 2.2;
+
+      signatureContext.lineCap = "round";
+
+      signatureContext.lineJoin = "round";
+
+      signatureContext.strokeStyle = "#153f78";
+
+      if (previous) {
+
+        const image = new Image();
+
+        image.onload = () => {
+          signatureContext.drawImage(
+            image,
+            0,
+            0,
+            rect.width,
+            rect.height
+          );
+        };
+
+        image.src = previous;
+      }
+
+    }
+
+    resizeSignatureCanvas(false);
+
+    let resizeTimer = null;
+
+    window.addEventListener("resize", () => {
+
+      clearTimeout(resizeTimer);
+
+      resizeTimer = setTimeout(
+        () => resizeSignatureCanvas(true),
+        180
+      );
+
+    });
+
+    function pointerPoint(event) {
+
+      const rect =
+        signatureCanvas.getBoundingClientRect();
+
+      return {
+        x: event.clientX - rect.left,
+        y: event.clientY - rect.top
+      };
+
+    }
+
+    signatureCanvas.addEventListener(
+      "pointerdown",
+      event => {
+
+        event.preventDefault();
+
+        signatureDrawing = true;
+
+        signatureCanvas.setPointerCapture(
+          event.pointerId
+        );
+
+        const point =
+          pointerPoint(event);
+
+        signatureContext.beginPath();
+
+        signatureContext.moveTo(
+          point.x,
+          point.y
+        );
+
+      }
+    );
+
+    signatureCanvas.addEventListener(
+      "pointermove",
+      event => {
+
+        if (!signatureDrawing) return;
+
+        event.preventDefault();
+
+        const point =
+          pointerPoint(event);
+
+        signatureContext.lineTo(
+          point.x,
+          point.y
+        );
+
+        signatureContext.stroke();
+
+        signatureHasInk = true;
+
+      }
+    );
+
+    function stopSignatureDrawing() {
+
+      signatureDrawing = false;
+
+      signatureContext.beginPath();
+
+    }
+
+    signatureCanvas.addEventListener(
+      "pointerup",
+      stopSignatureDrawing
+    );
+
+    signatureCanvas.addEventListener(
+      "pointercancel",
+      stopSignatureDrawing
+    );
+
+    signatureCanvas.addEventListener(
+      "lostpointercapture",
+      stopSignatureDrawing
+    );
+
+    $("clearSignatureBtn").addEventListener(
+      "click",
+      clearSignature
+    );
+
+    function clearSignature() {
+
+      const rect =
+        signatureCanvas.getBoundingClientRect();
+
+      signatureContext.clearRect(
+        0,
+        0,
+        rect.width,
+        rect.height
+      );
+
+      signatureHasInk = false;
+
+    }
+
+    /* -------------------------------------------------------
+       FORM VALIDATION
+    ------------------------------------------------------- */
+
+    function validateForm() {
+
+      const requiredValues = [
+
+        [
+          "Inspection date",
+          $("inspectionDate").value
+        ],
+
+        [
+          "Gate selection",
+          $("gate").value
+        ],
+
+        [
+          "Guard name",
+          $("guardName").value.trim()
+        ]
+
+      ];
+
+      for (const [label, value] of requiredValues) {
+
+        if (!value) {
+          return `${label} is required.`;
+        }
+
+      }
+
+      for (const item of CHECKPOINTS) {
+
+        const status =
+          selectedRadio(`status_${item.key}`);
+
+        if (!status) {
+
+          return `Please select Working or Not Working for: ${item.label}.`;
+
+        }
+
+        if (status === "Not Working") {
+
+          const card = checkGrid.querySelector(
+            `[data-key="${item.key}"]`
+          );
+
+          if (
+            !card.querySelector(".issue-detail")
+              .value.trim()
+          ) {
+
+            return `Please explain what is not working: ${item.label}.`;
+
+          }
+
+        }
+
+      }
+
+      const issue =
+        selectedRadio("additionalIssue");
+
+      if (!issue) {
+
+        return "Please answer: Any Additional Issue Found?";
+
+      }
+
+      if (issue === "Yes") {
+
+        if (!$("additionalIssueDetails").value.trim()) {
+          return "Please enter the additional issue details.";
+        }
+
+        if (!$("additionalAction").value.trim()) {
+          return "Please enter the action taken for the additional issue.";
+        }
+
+      }
+
+      const remarks =
+        selectedRadio("otherRemarks");
+
+      if (!remarks) {
+
+        return "Please answer: Any Other Remarks?";
+
+      }
+
+      if (
+        remarks === "Yes" &&
+        !$("otherRemarksDetails").value.trim()
+      ) {
+
+        return "Please enter the additional remarks.";
+
+      }
+
+      if (
+        !selfieDataUrl ||
+        !faceCheckResult?.passed
+      ) {
+
+        return "A clear selfie with exactly one detected face is required.";
+
+      }
+
+      if (!signatureHasInk) {
+
+        return "Guard signature is required. Please sign in the signature box.";
+
+      }
+
+      return "";
+
+    }
+
+    /* -------------------------------------------------------
+       REQUEST ID
+    ------------------------------------------------------- */
+
+    function createRequestId() {
+
+      if (crypto.randomUUID) {
+        return crypto.randomUUID();
+      }
+
+      return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}-${Math.random().toString(36).slice(2)}`;
+
+    }
+
+    /* -------------------------------------------------------
+       PAYLOAD
+    ------------------------------------------------------- */
+
+    function buildPayload() {
+
+      return {
+
+        version: 1,
+
+        requestId:
+          pendingRequestId || createRequestId(),
+
+        inspectionDate:
+          $("inspectionDate").value,
+
+        gate:
+          $("gate").value,
+
+        guardName:
+          $("guardName").value.trim(),
+
+        selfieDataUrl,
+
+        faceCheck:
+          faceCheckResult,
+
+        checks: CHECKPOINTS.map(item => {
+
+          const card = checkGrid.querySelector(
+            `[data-key="${item.key}"]`
+          );
+
+          const status =
+            selectedRadio(`status_${item.key}`);
+
+          return {
+
+            key: item.key,
+
+            label: item.label,
+
+            status,
+
+            issueDetails:
+              status === "Not Working"
+                ? card.querySelector(".issue-detail").value.trim()
+                : "",
+
+            actionTaken:
+              status === "Not Working"
+                ? card.querySelector(".issue-action").value.trim()
+                : ""
+
+          };
+
+        }),
+
+        additionalIssue: {
+
+          found:
+            selectedRadio("additionalIssue"),
+
+          details:
+            selectedRadio("additionalIssue") === "Yes"
+              ? $("additionalIssueDetails").value.trim()
+              : "",
+
+          actionTaken:
+            selectedRadio("additionalIssue") === "Yes"
+              ? $("additionalAction").value.trim()
+              : ""
+
+        },
+
+        otherRemarks: {
+
+          found:
+            selectedRadio("otherRemarks"),
+
+          details:
+            selectedRadio("otherRemarks") === "Yes"
+              ? $("otherRemarksDetails").value.trim()
+              : ""
+
+        },
+
+        signatureDataUrl:
+          signatureCanvas.toDataURL("image/png")
+
+      };
+
+    }
+
+    /* -------------------------------------------------------
+       SUBMISSION STATE
+    ------------------------------------------------------- */
+
+    function setSubmitting(value) {
+
+      isSubmitting = value;
+      submitBtn.disabled = value;
+      form.inert = value;
+
+      submitBtn.innerHTML = value
+        ? `${icon("i-refresh", "ic-sm")} Submitting...`
+        : `${icon("i-send", "ic-sm")} Submit Report`;
+
+      if (value) {
+        showSubmissionOverlay("loading");
+      } else {
+        hideSubmissionOverlay();
+      }
+
+    }
+
+    /* -------------------------------------------------------
+       FORM SUBMIT
+    ------------------------------------------------------- */
+
+    form.addEventListener(
+      "submit",
+      event => {
+
+        event.preventDefault();
+
+        if (isSubmitting) return;
+
+        hideMessage();
+
+        if (
+          !APPS_SCRIPT_URL.startsWith(
+            "https://script.google.com/macros/s/"
+          ) ||
+          !APPS_SCRIPT_URL.endsWith("/exec")
+        ) {
+
+          showMessage(
+            "Backend is not connected yet. Deploy Code.gs as a Web App and add its /exec URL in this file before testing submission.",
+            "error"
+          );
+
+          return;
+        }
+
+        const validationError =
+          validateForm();
+
+        if (validationError) {
+
+          showMessage(
+            validationError,
+            "error"
+          );
+
+          const target =
+            validationError.startsWith("Inspection date")
+              ? dateTrigger
+              : validationError.startsWith("Gate selection")
+                ? gateTrigger
+                : (
+                    form.querySelector(":invalid") ||
+                    $("selfieStatus")
+                  );
+
+          target.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+
+          return;
+        }
+
+        pendingRequestId =
+          pendingRequestId || createRequestId();
+
+        const payload =
+          buildPayload();
+
+        backendPayload.value =
+          JSON.stringify(payload);
+
+        transport.action =
+          APPS_SCRIPT_URL;
+
+        setSubmitting(true);
+
+        showMessage(
+          "Submitting the inspection report securely. Please keep this page open until confirmation appears.",
+          "info"
+        );
+
+        transport.submit();
+
+        clearTimeout(pendingTimeout);
+
+        pendingTimeout = setTimeout(() => {
+
+          if (isSubmitting) {
+            showSubmissionOverlay("waiting");
+          }
+
+        }, 90000);
+
+      }
+    );
+
+    /* -------------------------------------------------------
+       BACKEND ACKNOWLEDGEMENT
+    ------------------------------------------------------- */
+
+    window.addEventListener(
+      "message",
+      event => {
+
+        const responseHost = (() => {
+          try {
+            return new URL(event.origin).hostname;
+          } catch (_) {
+            return "";
+          }
+        })();
+
+        if (
+          responseHost !== "script.google.com" &&
+          !responseHost.endsWith(".googleusercontent.com")
+        ) {
+          return;
+        }
+
+        const data = event.data;
+
+        if (
+          !data ||
+          data.type !== "VPS_GATE_INSPECTION_RESULT" ||
+          data.requestId !== pendingRequestId
+        ) {
+          return;
+        }
+
+        clearTimeout(pendingTimeout);
+
+        if (data.status === "success") {
+
+          setSubmitting(true);
+
+          showMessage(
+            data.message ||
+              "Inspection report submitted successfully.",
+            "success"
+          );
+
+          submitBtn.innerHTML =
+            `${icon("i-check", "ic-sm")} Report Submitted`;
+
+          showSubmissionOverlay("success");
+
+          form.querySelectorAll(
+            "input, select, textarea, button"
+          ).forEach(el => {
+            el.disabled = true;
+          });
+
+        } else {
+
+          setSubmitting(false);
+
+          pendingRequestId = "";
+
+          showMessage(
+            data.message ||
+              "Submission failed. Please check the details and try again.",
+            "error"
+          );
+
+        }
+
+      }
+    );
+
+    /* -------------------------------------------------------
+       CLEAR FORM
+    ------------------------------------------------------- */
+
+    $("clearFormBtn").addEventListener(
+      "click",
+      () => {
+
+        if (isSubmitting) return;
+
+        if (
+          !window.confirm(
+            vpsTranslateString("Clear all entered inspection details, selfie and signature?")
+          )
+        ) {
+          return;
+        }
+
+        form.reset();
+
+        $("inspectionDate").value =
+          localISODate();
+
+        syncDateDisplay();
+
+        setGateValue("", false);
+
+        closeCalendar();
+
+        closeGateMenu();
+
+        checkGrid.querySelectorAll(
+          ".check-card"
+        ).forEach(card => {
+
+          card.classList.remove(
+            "is-working",
+            "is-not-working"
+          );
+
+          card.querySelector(
+            ".inline-issue"
+          ).classList.remove("open");
+
+          card.querySelector(
+            ".issue-detail"
+          ).required = false;
+
+          card.querySelector(
+            ".issue-detail"
+          ).value = "";
+
+          card.querySelector(
+            ".issue-action"
+          ).value = "";
+
+        });
+
+        [
+          "additionalIssueConditional",
+          "otherRemarksConditional"
+        ].forEach(id => {
+
+          $(id).classList.remove("open");
+
+        });
+
+        [
+          "additionalIssueDetails",
+          "additionalAction",
+          "otherRemarksDetails"
+        ].forEach(id => {
+
+          $(id).required = false;
+
+          $(id).value = "";
+
+        });
+
+        selfieDataUrl = "";
+
+        faceCheckResult = null;
+
+        $("selfiePreviewWrap").innerHTML =
+          icon("i-user");
+
+        $("selfieStatus").textContent =
+          "Selfie not captured";
+
+        $("selfieStatus").className =
+          "selfie-status";
+
+        $("openCameraBtn").hidden = false;
+
+        $("retakeSelfieBtn").hidden = true;
+
+        clearSignature();
+
+        pendingRequestId = "";
+
+        hideMessage();
+
+      }
+    );
+
+    /* =========================================================
+       LANGUAGE SWITCHER (ENGLISH / HINDI)
+       ========================================================= */
+
+    const VPS_TRANSLATIONS = {
+      "Weekly Tablet Inspection Report": "साप्ताहिक टैबलेट निरीक्षण रिपोर्ट",
+      "VANASTHALI PUBLIC SCHOOL": "वनस्थली पब्लिक स्कूल",
+      "WEEKLY TABLET INSPECTION": "साप्ताहिक टैबलेट निरीक्षण",
+      "VANASTHALI PUBLIC SCHOOL • WEEKLY TABLET INSPECTION": "वनस्थली पब्लिक स्कूल • साप्ताहिक टैबलेट निरीक्षण",
+      "Inspection Details": "निरीक्षण विवरण",
+      "ALL FIELDS REQUIRED": "सभी फ़ील्ड अनिवार्य",
+      "Inspection Date": "निरीक्षण दिनांक",
+      "Gate Selection": "गेट चुनें",
+      "Guard Name": "गार्ड का नाम",
+      "Enter your full name": "अपना पूरा नाम दर्ज करें",
+      "Draw your signature here": "यहाँ अपने हस्ताक्षर करें",
+      "Choose inspection date": "निरीक्षण की तारीख चुनें",
+      "Select Date": "तारीख चुनें",
+      "Select Gate": "गेट चुनें",
+      "Gate 1": "गेट 1",
+      "Gate 2": "गेट 2",
+      "Guard Selfie (Live)": "गार्ड की लाइव सेल्फ़ी",
+      "Selfie not captured": "सेल्फ़ी नहीं ली गई",
+      "Take Live Selfie": "लाइव सेल्फ़ी लें",
+      "Retake": "दोबारा लें",
+      "One clear face must be visible.": "एक व्यक्ति का चेहरा साफ़ दिखाई देना चाहिए।",
+      "Tablet Inspection Checklist": "टैबलेट निरीक्षण चेकलिस्ट",
+      "5 CHECKPOINTS": "5 जाँच बिंदु",
+      "Tab ON / Power Working": "टैब चालू / पावर कार्यरत",
+      "Battery / Charging": "बैटरी / चार्जिंग",
+      "Internet Connection": "इंटरनेट कनेक्शन",
+      "School ERP App / Login": "स्कूल ERP ऐप / लॉगिन",
+      "Touch Screen / Display": "टच स्क्रीन / डिस्प्ले",
+      "Working": "कार्यरत",
+      "Not Working": "काम नहीं कर रहा",
+      "Explain the problem": "समस्या बताएं",
+      "What exactly is not working?": "क्या ठीक से काम नहीं कर रहा है?",
+      "Action Taken / Support Required": "की गई कार्रवाई / आवश्यक सहायता",
+      "Describe the problem": "समस्या का विवरण दें",
+      "Mention action taken or support required": "की गई कार्रवाई या आवश्यक सहायता लिखें",
+      "Additional Information": "अतिरिक्त जानकारी",
+      "Any Additional Issue Found?": "क्या कोई अतिरिक्त समस्या मिली?",
+      "Yes": "हाँ",
+      "No": "नहीं",
+      "Issue Details": "समस्या का विवरण",
+      "Describe the issue": "समस्या का विवरण दें",
+      "Action taken / support required": "की गई कार्रवाई / आवश्यक सहायता",
+      "Action Taken": "की गई कार्रवाई",
+      "Any Other Remarks?": "क्या कोई अन्य टिप्पणी है?",
+      "Additional Remarks": "अतिरिक्त टिप्पणी",
+      "Write any additional remarks": "अतिरिक्त टिप्पणी लिखें",
+      "Guard Confirmation & Signature": "गार्ड की पुष्टि और हस्ताक्षर",
+      "SIGN WITH FINGER OR MOUSE": "उंगली या माउस से हस्ताक्षर करें",
+      "Guard Signature": "गार्ड के हस्ताक्षर",
+      "Use your finger on the tablet screen or mouse to sign.": "टैबलेट पर उंगली या माउस से हस्ताक्षर करें।",
+      "Selfie and signature are submitted to the school's private inspection storage. Camera preview is processed on this device for face presence detection.": "सेल्फ़ी और हस्ताक्षर स्कूल के निजी निरीक्षण स्टोरेज में जमा किए जाते हैं। कैमरा प्रीव्यू में चेहरे की जाँच इसी डिवाइस पर होती है।",
+      "Clear": "साफ़ करें",
+      "Clear Form": "फ़ॉर्म साफ़ करें",
+      "Submit Report": "रिपोर्ट जमा करें",
+      "Submitting...": "जमा हो रही है...",
+      "Report Submitted": "रिपोर्ट जमा हो गई",
+      "Choose Language": "भाषा चुनें",
+      "Choose language": "भाषा चुनें",
+      "English": "अंग्रेज़ी",
+      "Dark Mode": "डार्क मोड",
+      "Light Mode": "लाइट मोड",
+      "Today": "आज",
+      "Cancel": "रद्द करें",
+      "January": "जनवरी",
+      "February": "फ़रवरी",
+      "March": "मार्च",
+      "April": "अप्रैल",
+      "May": "मई",
+      "June": "जून",
+      "July": "जुलाई",
+      "August": "अगस्त",
+      "September": "सितंबर",
+      "October": "अक्टूबर",
+      "November": "नवंबर",
+      "December": "दिसंबर",
+      "Jan": "जन",
+      "Feb": "फ़र",
+      "Mar": "मार्च",
+      "Apr": "अप्रै",
+      "Jun": "जून",
+      "Jul": "जुल",
+      "Aug": "अग",
+      "Sep": "सित",
+      "Oct": "अक्टू",
+      "Nov": "नवं",
+      "Dec": "दिसं",
+      "Sun": "रवि",
+      "Mon": "सोम",
+      "Tue": "मंगल",
+      "Wed": "बुध",
+      "Thu": "गुरु",
+      "Fri": "शुक्र",
+      "Sat": "शनि",
+      "Camera is not running.": "कैमरा चालू नहीं है।",
+      "Camera ready. Centre your face inside the guide.": "कैमरा तैयार है। अपना चेहरा फ्रेम के बीच में रखें।",
+      "Camera is still starting. Please wait a moment.": "कैमरा शुरू हो रहा है। कृपया एक क्षण प्रतीक्षा करें।",
+      "Loading face detector and checking the captured image on this device...": "चेहरे की जाँच हो रही है...",
+      "One clear face detected. Selfie accepted.": "एक साफ़ चेहरा मिला। सेल्फ़ी स्वीकार कर ली गई।",
+      "Face detected • Selfie ready": "चेहरा मिला • सेल्फ़ी तैयार",
+      "Take Guard Selfie": "गार्ड की सेल्फ़ी लें",
+      "Capture & Check Face": "सेल्फ़ी लें और चेहरा जाँचें",
+      "Close camera": "कैमरा बंद करें",
+      "No face detected. Keep your face clearly visible and capture again.": "चेहरा नहीं मिला। चेहरा साफ़ दिखाकर दोबारा सेल्फ़ी लें।",
+      "More than one face detected. Only the guard should be visible.": "एक से अधिक चेहरे मिले। फ्रेम में केवल गार्ड होना चाहिए।",
+      "Face could not be verified. Please capture again.": "चेहरे की पुष्टि नहीं हो सकी। दोबारा सेल्फ़ी लें।",
+      "Face is too small or unclear. Move closer to the camera and use better lighting.": "चेहरा बहुत छोटा या धुंधला है। कैमरे के पास आएँ और बेहतर रोशनी रखें।",
+      "Keep your face centred inside the guide and capture again.": "चेहरे को फ्रेम के बीच में रखें और दोबारा सेल्फ़ी लें।",
+      "Face verification could not load. Check the internet connection and try again. Submission remains disabled until the face check succeeds.": "चेहरे की जाँच लोड नहीं हो सकी। इंटरनेट जाँचकर दोबारा प्रयास करें। जाँच सफल होने तक रिपोर्ट जमा नहीं होगी।",
+      "Camera access requires HTTPS. Open the HTTPS website or localhost in a supported browser.": "कैमरा चलाने के लिए HTTPS या localhost आवश्यक है।",
+      "Camera permission was not granted or the camera is unavailable. Allow camera access in the browser and try again.": "कैमरा अनुमति नहीं मिली या कैमरा उपलब्ध नहीं है। ब्राउज़र में कैमरा अनुमति दें और फिर प्रयास करें।",
+      "Keep one person's face centred, close to the camera and clearly lit. Remove obstructions from the face.": "एक व्यक्ति का चेहरा फ्रेम के बीच में रखें। पर्याप्त रोशनी रखें और चेहरे को ढकने वाली चीज़ें हटा दें।",
+      "Please answer: Any Additional Issue Found?": "कृपया बताएँ: क्या कोई अतिरिक्त समस्या मिली?",
+      "Please answer: Any Other Remarks?": "कृपया बताएँ: क्या कोई अन्य टिप्पणी है?",
+      "Please enter the additional issue details.": "कृपया अतिरिक्त समस्या का विवरण दें।",
+      "Please enter the action taken for the additional issue.": "कृपया अतिरिक्त समस्या पर की गई कार्रवाई लिखें।",
+      "Please enter the additional remarks.": "कृपया अतिरिक्त टिप्पणी लिखें।",
+      "A clear selfie with exactly one detected face is required.": "एक स्पष्ट सेल्फ़ी आवश्यक है जिसमें केवल एक चेहरा हो।",
+      "Guard signature is required. Please sign in the signature box.": "गार्ड के हस्ताक्षर आवश्यक हैं। कृपया हस्ताक्षर बॉक्स में हस्ताक्षर करें।",
+      "Please explain what is not working:": "कृपया बताएं कि क्या काम नहीं कर रहा है:",
+      "Please select Working or Not Working for:": "कृपया इस जाँच के लिए कार्यरत या काम नहीं कर रहा चुनें:",
+      "Backend is not connected yet. Deploy Code.gs as a Web App and add its /exec URL in this file before testing submission.": "Backend अभी कनेक्ट नहीं है। रिपोर्ट जमा करने से पहले Code.gs का Web App URL जोड़ें।",
+      "Submitting the inspection report securely. Please keep this page open until confirmation appears.": "निरीक्षण रिपोर्ट जमा हो रही है। पुष्टि आने तक यह पेज खुला रखें।",
+      "No confirmation received. Do not submit repeatedly. Ask the administrator to check the response sheet before retrying.": "पुष्टि नहीं मिली। बार-बार Submit न करें। दोबारा प्रयास करने से पहले एडमिन से जाँच करवाएँ।",
+      "Inspection report submitted successfully.": "निरीक्षण रिपोर्ट सफलतापूर्वक जमा हो गई।",
+      "Submission failed. Please check the details and try again.": "रिपोर्ट जमा नहीं हुई। विवरण जाँचकर दोबारा प्रयास करें।",
+      "Clear all entered inspection details, selfie and signature?": "क्या आप सभी विवरण, सेल्फ़ी और हस्ताक्षर साफ़ करना चाहते हैं?"
+    };
+
+    const VPS_TRANSLATION_REVERSE = new Map(
+      Object.entries(VPS_TRANSLATIONS).map(
+        ([english, hindi]) => [hindi, english]
+      )
+    );
+
+    const vpsTextOriginals = new WeakMap();
+    const vpsAttributeOriginals = new WeakMap();
+
+    let vpsLanguage = "en";
+    let vpsTranslationObserver = null;
+    let vpsObserverPaused = false;
+
+    try {
+      vpsLanguage =
+        localStorage.getItem("vps-inspection-language") === "hi"
+          ? "hi"
+          : "en";
+    } catch (_) {}
+
+    function vpsTranslateString(value) {
+      if (!value) return value;
+
+      const english =
+        VPS_TRANSLATION_REVERSE.get(value) || value;
+
+      if (vpsLanguage !== "hi") {
+        return english;
+      }
+
+      if (VPS_TRANSLATIONS[english]) {
+        return VPS_TRANSLATIONS[english];
+      }
+
+      let match = english.match(
+        /^Please select Working or Not Working for: (.+)\.$/
+      );
+
+      if (match) {
+        const checkpoint =
+          VPS_TRANSLATIONS[match[1]] || match[1];
+
+        return `कृपया ${checkpoint} के लिए कार्यरत या काम नहीं कर रहा चुनें।`;
+      }
+
+      match = english.match(
+        /^Please explain what is not working: (.+)\.$/
+      );
+
+      if (match) {
+        const checkpoint =
+          VPS_TRANSLATIONS[match[1]] || match[1];
+
+        return `कृपया ${checkpoint} में क्या काम नहीं कर रहा है, उसका विवरण दें।`;
+      }
+
+      match = english.match(/^(.+) is required\.$/);
+
+      if (match) {
+        const label =
+          VPS_TRANSLATIONS[match[1]] || match[1];
+
+        return `${label} आवश्यक है।`;
+      }
+
+      return english;
+    }
+
+    function vpsTranslateTextNode(node) {
+      if (
+        !node ||
+        !node.nodeValue ||
+        !node.nodeValue.trim() ||
+        node.parentElement?.closest("script,style")
+      ) {
+        return;
+      }
+
+      if (!vpsTextOriginals.has(node)) {
+        vpsTextOriginals.set(node, node.nodeValue);
+      }
+
+      const original = vpsTextOriginals.get(node);
+      const leading = (original.match(/^\s*/) || [""])[0];
+      const trailing = (original.match(/\s*$/) || [""])[0];
+
+      const end = original.length - trailing.length;
+      const core = original.slice(leading.length, end);
+
+      if (!core) return;
+
+      const translated = vpsTranslateString(core);
+      const next = leading + translated + trailing;
+
+      if (node.nodeValue !== next) {
+        node.nodeValue = next;
+      }
+    }
+
+    function vpsGetAttributeMap(element) {
+      let map = vpsAttributeOriginals.get(element);
+
+      if (!map) {
+        map = new Map();
+        vpsAttributeOriginals.set(element, map);
+      }
+
+      return map;
+    }
+
+    function vpsTranslateAttributes(element, rememberNew = true) {
+      if (!element || element.nodeType !== Node.ELEMENT_NODE) return;
+
+      const attributes = ["placeholder", "aria-label", "title"];
+
+      for (const name of attributes) {
+        if (!element.hasAttribute(name)) continue;
+
+        const map = vpsGetAttributeMap(element);
+
+        if (!map.has(name) && rememberNew) {
+          map.set(name, element.getAttribute(name));
+        }
+
+        const original = map.get(name);
+
+        if (original === undefined) continue;
+
+        const translated = vpsTranslateString(original);
+
+        if (element.getAttribute(name) !== translated) {
+          element.setAttribute(name, translated);
+        }
+      }
+    }
+
+    function vpsWalkAndTranslate(root) {
+      if (!root) return;
+
+      if (root.nodeType === Node.TEXT_NODE) {
+        vpsTranslateTextNode(root);
+        return;
+      }
+
+      if (
+        root.nodeType !== Node.ELEMENT_NODE &&
+        root.nodeType !== Node.DOCUMENT_FRAGMENT_NODE
+      ) {
+        return;
+      }
+
+      if (root.nodeType === Node.ELEMENT_NODE) {
+        vpsTranslateAttributes(root);
+      }
+
+      const walker = document.createTreeWalker(
+        root,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode(node) {
+            return node.parentElement?.closest("script,style")
+              ? NodeFilter.FILTER_REJECT
+              : NodeFilter.FILTER_ACCEPT;
+          }
+        }
+      );
+
+      let node;
+
+      while ((node = walker.nextNode())) {
+        vpsTranslateTextNode(node);
+      }
+
+      if (root.querySelectorAll) {
+        root.querySelectorAll(
+          "[placeholder], [aria-label], [title]"
+        ).forEach(element => {
+          vpsTranslateAttributes(element);
+        });
+      }
+    }
+
+    function vpsUpdateLanguageControls() {
+      const label =
+        document.getElementById("languageButtonLabel");
+
+      if (label) {
+        label.textContent =
+          vpsLanguage === "hi" ? "हिंदी" : "EN";
+      }
+
+      const trigger =
+        document.getElementById("languageTrigger");
+
+      if (trigger) {
+        trigger.setAttribute(
+          "aria-label",
+          vpsLanguage === "hi"
+            ? "भाषा चुनें"
+            : "Choose language"
+        );
+
+        trigger.title =
+          vpsLanguage === "hi"
+            ? "भाषा चुनें"
+            : "Choose language";
+      }
+
+      document.querySelectorAll(".language-option").forEach(option => {
+        option.setAttribute(
+          "aria-checked",
+          String(option.dataset.language === vpsLanguage)
+        );
+      });
+
+      document.documentElement.lang = vpsLanguage;
+
+      document.title = vpsLanguage === "hi"
+        ? "साप्ताहिक टैबलेट निरीक्षण रिपोर्ट | वनस्थली पब्लिक स्कूल"
+        : "Weekly Tablet Inspection Report | Vanasthali Public School";
+    }
+
+    function vpsApplyLanguage(language) {
+      vpsLanguage = language === "hi" ? "hi" : "en";
+
+      if (vpsTranslationObserver) {
+        vpsTranslationObserver.disconnect();
+      }
+
+      vpsWalkAndTranslate(document.body);
+      vpsUpdateLanguageControls();
+
+      try {
+        localStorage.setItem(
+          "vps-inspection-language",
+          vpsLanguage
+        );
+      } catch (_) {}
+
+      if (vpsTranslationObserver) {
+        vpsTranslationObserver.observe(document.body, {
+          subtree: true,
+          childList: true,
+          characterData: true,
+          attributes: true,
+          attributeFilter: [
+            "placeholder",
+            "aria-label",
+            "title"
+          ]
+        });
+      }
+    }
+
+    function vpsProcessMutations(records) {
+      if (vpsObserverPaused) return;
+
+      vpsObserverPaused = true;
+
+      if (vpsTranslationObserver) {
+        vpsTranslationObserver.disconnect();
+      }
+
+      for (const record of records) {
+
+        if (record.type === "characterData") {
+
+          vpsTextOriginals.set(
+            record.target,
+            record.target.nodeValue
+          );
+
+          vpsTranslateTextNode(record.target);
+        }
+
+        if (record.type === "childList") {
+
+          record.addedNodes.forEach(node => {
+            vpsWalkAndTranslate(node);
+          });
+
+        }
+
+        if (record.type === "attributes") {
+
+          const map = vpsGetAttributeMap(record.target);
+          const name = record.attributeName;
+
+          map.set(
+            name,
+            record.target.getAttribute(name)
+          );
+
+          vpsTranslateAttributes(
+            record.target,
+            false
+          );
+        }
+
+      }
+
+      if (vpsTranslationObserver) {
+        vpsTranslationObserver.observe(document.body, {
+          subtree: true,
+          childList: true,
+          characterData: true,
+          attributes: true,
+          attributeFilter: [
+            "placeholder",
+            "aria-label",
+            "title"
+          ]
+        });
+      }
+
+      vpsObserverPaused = false;
+    }
+
+    vpsTranslationObserver = new MutationObserver(
+      vpsProcessMutations
+    );
+
+    vpsTranslationObserver.observe(document.body, {
+      subtree: true,
+      childList: true,
+      characterData: true,
+      attributes: true,
+      attributeFilter: [
+        "placeholder",
+        "aria-label",
+        "title"
+      ]
+    });
+
+    const vpsLanguageTrigger =
+      document.getElementById("languageTrigger");
+
+    const vpsLanguageMenu =
+      document.getElementById("languageMenu");
+
+    vpsLanguageTrigger.addEventListener("click", () => {
+
+      const opening = vpsLanguageMenu.hidden;
+
+      vpsLanguageMenu.hidden = !opening;
+
+      vpsLanguageTrigger.setAttribute(
+        "aria-expanded",
+        String(opening)
+      );
+
+    });
+
+    vpsLanguageMenu.addEventListener("click", event => {
+
+      const option =
+        event.target.closest("[data-language]");
+
+      if (!option) return;
+
+      vpsApplyLanguage(option.dataset.language);
+
+      vpsLanguageMenu.hidden = true;
+
+      vpsLanguageTrigger.setAttribute(
+        "aria-expanded",
+        "false"
+      );
+
+      vpsLanguageTrigger.focus({
+        preventScroll: true
+      });
+
+    });
+
+    document.addEventListener("pointerdown", event => {
+
+      if (
+        !vpsLanguageMenu.hidden &&
+        !vpsLanguageMenu.contains(event.target) &&
+        !vpsLanguageTrigger.contains(event.target)
+      ) {
+
+        vpsLanguageMenu.hidden = true;
+
+        vpsLanguageTrigger.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+      }
+
+    });
+
+    document.addEventListener("keydown", event => {
+
+      if (
+        event.key === "Escape" &&
+        !vpsLanguageMenu.hidden
+      ) {
+
+        vpsLanguageMenu.hidden = true;
+
+        vpsLanguageTrigger.setAttribute(
+          "aria-expanded",
+          "false"
+        );
+
+        vpsLanguageTrigger.focus({
+          preventScroll: true
+        });
+
+      }
+
+    });
+
+    /* =========================================================
+       DARK / LIGHT MODE WITH BUTTON-ORIGIN CIRCULAR REVEAL
+       ========================================================= */
+
+    let vpsTheme = "light";
+
+    try {
+      vpsTheme =
+        localStorage.getItem("vps-inspection-theme") === "dark"
+          ? "dark"
+          : "light";
+    } catch (_) {}
+
+    const vpsThemeButton =
+      document.getElementById("themeToggle");
+
+    function vpsApplyTheme(theme) {
+
+      vpsTheme =
+        theme === "dark" ? "dark" : "light";
+
+      document.documentElement.dataset.theme =
+        vpsTheme;
+
+      try {
+        localStorage.setItem(
+          "vps-inspection-theme",
+          vpsTheme
+        );
+      } catch (_) {}
+
+      const dark = vpsTheme === "dark";
+
+      document.getElementById("themeIcon").innerHTML =
+        `<use href="#${dark ? "i-sun" : "i-moon"}"></use>`;
+
+      const themeLabel =
+        document.getElementById("themeButtonLabel");
+
+      const englishLabel =
+        dark ? "Light Mode" : "Dark Mode";
+
+      const walker = document.createTreeWalker(
+        themeLabel,
+        NodeFilter.SHOW_TEXT
+      );
+
+      let labelNode = walker.nextNode();
+
+      if (!labelNode) {
+        labelNode = document.createTextNode(englishLabel);
+        themeLabel.appendChild(labelNode);
+      }
+
+      vpsTextOriginals.set(
+        labelNode,
+        englishLabel
+      );
+
+      labelNode.nodeValue =
+        vpsTranslateString(englishLabel);
+
+      vpsThemeButton.setAttribute(
+        "aria-label",
+        dark
+          ? "Switch to light mode"
+          : "Switch to dark mode"
+      );
+
+      vpsThemeButton.title =
+        vpsTranslateString(
+          dark ? "Light Mode" : "Dark Mode"
+        );
+    }
+
+    vpsThemeButton.addEventListener("click", event => {
+
+      const nextTheme =
+        vpsTheme === "dark" ? "light" : "dark";
+
+      const rect =
+        vpsThemeButton.getBoundingClientRect();
+
+      const x =
+        Number.isFinite(event.clientX) && event.clientX > 0
+          ? event.clientX
+          : rect.left + rect.width / 2;
+
+      const y =
+        Number.isFinite(event.clientY) && event.clientY > 0
+          ? event.clientY
+          : rect.top + rect.height / 2;
+
+      const width = window.innerWidth;
+      const height = window.innerHeight;
+
+      const radius = Math.ceil(Math.max(
+        Math.hypot(x, y),
+        Math.hypot(width - x, y),
+        Math.hypot(x, height - y),
+        Math.hypot(width - x, height - y)
+      ));
+
+      const root = document.documentElement;
+
+      root.style.setProperty("--theme-x", `${x}px`);
+      root.style.setProperty("--theme-y", `${y}px`);
+      root.style.setProperty("--theme-radius", `${radius}px`);
+
+      if (
+        typeof document.startViewTransition === "function" &&
+        !window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches
+      ) {
+
+        document.startViewTransition(() => {
+          vpsApplyTheme(nextTheme);
+        });
+
+      } else {
+
+        vpsApplyTheme(nextTheme);
+
+      }
+
+    });
+
+    /* Apply saved appearance and language after all existing
+       form controls and listeners have been initialized. */
+
+    vpsApplyTheme(vpsTheme);
+    vpsApplyLanguage(vpsLanguage);
+
+  </script>
+
+</body>
+</html>
